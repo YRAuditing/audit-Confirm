@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CF Bank Manager</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#102a4b">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js"></script>
+<style>
+/* ธีมสีตามโลโก้ YR: น้ำเงินกรมท่า #102A4B + ชมพู #E7277D */
+:root{--ink:#1f2937;--mute:#6b7280;--line:#d6d9e0;--bg:#f5f6f9;--card:#fff;--acc:#102a4b;--acc-h:#1c3d68;--acc2:#eef1f7;--pink:#e7277d;--pink-h:#c91f69;--pinkbg:#fde8f1;
+  --ok:#15803d;--okbg:#e7f6ec;--bad:#b91c1c;--badbg:#fdecec;--warn:#92400e;--warnbg:#fff6d6;--info:#102a4b;--infobg:#e6ebf3}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:"Sarabun","TH Sarabun New",Tahoma,sans-serif;font-size:15px;color:var(--ink);background:var(--bg);line-height:1.5}
+.app-head{position:sticky;top:0;z-index:20;background:var(--acc);color:#fff;padding:8px 16px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;border-bottom:3px solid var(--pink)}
+.app-head .logo{width:36px;height:36px;border-radius:8px;background:#fff;object-fit:contain;padding:1px;flex:0 0 auto}
+.app-head h1{font-size:19px;margin:0}
+.app-head h1 span{color:var(--pink)}
+.app-head .sub{opacity:.85;font-size:13px;margin-right:auto}
+.app-head .pill{background:rgba(255,255,255,.15);border-radius:999px;padding:2px 10px;font-size:13px}
+.app-head .pill a{color:#fff;text-decoration:underline;margin-left:6px}
+nav.tabs{display:flex;gap:2px;background:#e4e8f0;padding:4px 12px 0;overflow-x:auto;position:sticky;top:55px;z-index:19}
+nav.tabs button{border:0;background:transparent;padding:8px 14px;font:inherit;cursor:pointer;border-radius:6px 6px 0 0;color:#374151;white-space:nowrap}
+nav.tabs button:hover{color:var(--pink)}
+nav.tabs button.on{background:var(--card);color:var(--acc);font-weight:700;box-shadow:inset 0 3px 0 var(--pink)}
+nav.tabs .badge{display:inline-block;min-width:18px;padding:0 5px;border-radius:9px;background:var(--bad);color:#fff;font-size:11px;margin-left:4px;text-align:center}
+main{padding:16px;max-width:1320px;margin:0 auto}
+section.tab{display:none}section.tab.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:14px}
+h2{font-size:18px;margin:0 0 10px;color:var(--acc)}h3{font-size:16px;margin:14px 0 6px;color:var(--acc)}
+.card>h2{border-left:4px solid var(--pink);padding-left:8px}
+.muted{color:var(--mute);font-size:13px}
+button,.btn{font:inherit;font-size:14px;padding:5px 12px;border:1px solid #9ca3af;background:#fff;border-radius:6px;cursor:pointer;color:var(--ink)}
+button:hover{border-color:var(--pink);color:var(--pink)}
+button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+button.pri:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+button:disabled{opacity:.5;cursor:not-allowed}
+button.pri:disabled:hover{background:var(--acc);border-color:var(--acc)}
+button.danger{color:var(--bad);border-color:#f3b4b4}
+button.sm{padding:2px 8px;font-size:13px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.grow{flex:1}
+input,select,textarea{font:inherit;font-size:14px;padding:5px 8px;border:1px solid #c4c9d1;border-radius:6px;background:#fff;color:var(--ink);max-width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid #f6a9cb;border-color:var(--pink)}
+input[type=checkbox],input[type=radio]{accent-color:var(--pink)}
+a{color:var(--pink)}
+label.f{display:flex;flex-direction:column;gap:2px;font-size:13px;color:#374151}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px 14px}
+.grid .wide{grid-column:1/-1}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.stat .n{font-size:26px;font-weight:700;line-height:1.2}
+.stat .l{font-size:13px;color:var(--mute)}
+.stat.bad .n{color:var(--bad)}.stat.warn .n{color:var(--warn)}.stat.ok .n{color:var(--ok)}
+.tbl-wrap{overflow:auto;border:1px solid var(--line);border-radius:8px;background:#fff;max-height:65vh}
+table.t{border-collapse:collapse;width:100%;font-size:13.5px}
+table.t th,table.t td{border-bottom:1px solid #eceef1;padding:5px 8px;text-align:left;vertical-align:top}
+table.t th{background:var(--acc2);color:var(--acc);position:sticky;top:0;z-index:1;white-space:nowrap;font-weight:600}
+table.t tr:hover td{background:#fafbfd}
+table.t td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;padding:0 7px;border-radius:9px;font-size:12px;white-space:nowrap;margin:1px 2px 1px 0}
+.tag.error{background:var(--badbg);color:var(--bad)}
+.tag.warn{background:var(--warnbg);color:var(--warn)}
+.tag.info{background:var(--infobg);color:var(--info)}
+.tag.ok{background:var(--okbg);color:var(--ok)}
+.st{font-size:12px;padding:1px 4px}
+.notice{border-left:4px solid var(--pink);background:var(--pinkbg);padding:8px 12px;border-radius:4px;font-size:14px;margin-bottom:12px}
+.notice.warn{border-color:#d97706;background:var(--warnbg)}
+.notice.bad{border-color:var(--bad);background:var(--badbg)}
+.drop{border:2px dashed #9fb3c8;border-radius:8px;padding:18px;text-align:center;background:#fafcff;cursor:pointer}
+.drop:hover{border-color:var(--pink)}
+.drop.over{background:var(--pinkbg);border-color:var(--pink)}
+dialog{border:0;border-radius:10px;padding:0;width:min(920px,96vw);max-height:92vh;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+dialog::backdrop{background:rgba(15,23,42,.45)}
+dialog .dh{position:sticky;top:0;background:var(--acc);color:#fff;padding:10px 16px;display:flex;align-items:center;gap:8px;z-index:2;border-bottom:3px solid var(--pink)}
+dialog .dh h2{margin:0;color:#fff;font-size:17px}
+dialog .db{padding:14px 16px}
+dialog .df{position:sticky;bottom:0;background:#f8fafc;border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:8px;justify-content:flex-end}
+.rulebox{background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13.5px}
+.rulebox dt{font-weight:600;margin-top:4px}.rulebox dd{margin:0 0 2px 0}
+ul.chk{list-style:none;padding:0;margin:0}
+ul.chk li{padding:3px 0 3px 24px;position:relative}
+ul.chk li::before{content:"☐";position:absolute;left:2px;top:2px;font-size:15px}
+.issue-list li{margin:2px 0}
+.hidden{display:none!important}
+table.xlsheet{font-family:"Angsana New","AngsanaUPC",serif;font-size:14pt;line-height:1.1}
+table.xlsheet th,table.xlsheet td{border:1px solid #d4d4d4;white-space:nowrap;min-width:70px;height:24px}
+table.xlsheet th.cl,table.xlsheet td.rn,table.xlsheet th.rn{background:#f3f3f3;color:#555;text-align:center;font-family:Sarabun,sans-serif;font-size:12px;font-weight:400;min-width:34px}
+table.xlsheet tr.hdr td:not(.rn){background:var(--acc);color:#fff;font-weight:bold;text-align:center;white-space:normal;min-width:110px}
+.toast{position:fixed;right:16px;bottom:16px;background:#111827;color:#fff;padding:10px 14px;border-radius:8px;font-size:14px;z-index:99;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw}
+.toast.on{opacity:.95}
+
+/* ===== Letter (A4) ===== */
+#printArea{display:flex;flex-direction:column;align-items:center;gap:18px;padding:10px 0}
+.letter{width:210mm;min-height:297mm;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.15);padding:14mm 18mm 12mm 22mm;
+  font-family:"Angsana New","AngsanaUPC",serif;font-size:14pt;line-height:1.12;color:#000;position:relative}
+.letter *{font-family:inherit}
+.letter .lh{border:1px dashed #999;color:#777;text-align:center;padding:4mm;margin-bottom:3mm;font-style:italic}
+.letter .ttl{text-align:center;font-weight:bold;margin:0 0 3mm}
+.letter .refbox{display:inline-block;border:1px solid #000;padding:1mm 3mm;min-width:95mm}
+.letter .date{text-align:right;margin:2mm 0}
+.letter p{margin:0}
+.letter .ind{text-indent:12mm;text-align:justify;text-justify:inter-character}
+.letter table.lt{border-collapse:collapse;width:100%;margin:1.5mm 0}
+.letter table.lt td{border:1px solid #000;padding:.3mm 2mm;vertical-align:top}
+.letter table.lt td:first-child{width:45mm;white-space:nowrap}
+.letter table.lt td b{font-weight:bold}
+.letter .cb{font-family:"Segoe UI Symbol","Arial Unicode MS",sans-serif;font-size:11pt}
+.letter .sig{display:flex;align-items:flex-start;gap:6mm;margin-top:4mm}
+.letter .sigcol{margin-left:auto;text-align:center}
+.letter .sigrow{display:flex;justify-content:center;gap:6mm}
+.letter .sigblk{text-align:center;min-width:62mm}
+.letter .stamp{flex:0 0 30mm;margin-left:4mm;margin-top:12mm;height:22mm;border:1px solid #000;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12pt;line-height:1.05}
+.letter .sigtitle{text-align:center;margin-top:1mm;font-size:14pt}
+.letter .closing{text-align:center;margin:0}
+.letter .hl{background:#fff3b0}
+/* หน้าเงื่อนไขธนาคาร (ใช้ภายใน) */
+.letter.cond .ctop{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #000;padding-bottom:1.5mm;margin-bottom:2mm}
+.letter.cond .ctop .stampbox{border:1.5px solid #000;padding:.5mm 3mm;font-weight:bold;white-space:nowrap}
+.letter.cond h4{margin:2mm 0 .5mm;font-size:15pt}
+.letter.cond table.lt td:first-child{width:42mm}
+.letter.cond ul{margin:0;padding-left:0;list-style:none}
+.letter.cond ul li{padding-left:7mm;text-indent:-7mm;margin:.4mm 0}
+.letter.cond .warnline{border:1px solid #000;padding:1mm 2mm;margin:1mm 0;background:#fff}
+.letter.cond .track td{height:7mm}
+.letter.cond .src{font-size:12pt;color:#333;margin-top:3mm}
+@page{size:A4 portrait;margin:0}
+@media print{
+  body{background:#fff}
+  .app-head,nav.tabs,main>section:not(#tab-print),#tab-print>.card,.toast,dialog{display:none!important}
+  main{padding:0;max-width:none}
+  #tab-print{display:block!important}
+  #printArea{padding:0;gap:0;display:block}
+  .letter{box-shadow:none;margin:0;page-break-after:always;break-after:page;min-height:auto;height:297mm;overflow:hidden}
+  .letter:last-child{page-break-after:auto;break-after:auto}
+  .letter .hl{background:none}
+}
+@media (max-width:700px){
+  .app-head{position:static}
+  nav.tabs{top:0}
+  main{padding:10px}
+  .letter{transform-origin:top left}
+}
+</style>
+</head>
+<body>
+<header class="app-head">
+  <img class="logo" src="data:image/png;base64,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" alt="YR Auditing">
+  <h1>CF Bank <span>Manager</span></h1>
+  <span class="sub">ระบบจัดทำและติดตามหนังสือยืนยันยอดธนาคาร</span>
+  <span class="pill" id="hdrYear"></span>
+  <span class="pill" id="hdrCount"></span>
+  <span class="pill hidden" id="whoami"></span>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-tab="home" class="on">ภาพรวม</button>
+  <button data-tab="list">รายการหนังสือ</button>
+  <button data-tab="issues">ตรวจข้อมูล <span class="badge hidden" id="issueBadge"></span></button>
+  <button data-tab="print">พิมพ์หนังสือ</button>
+  <button data-tab="rules">กฎธนาคาร</button>
+  <button data-tab="settings">ตั้งค่า</button>
+</nav>
+<main>
+
+<!-- ===== HOME ===== -->
+<section class="tab on" id="tab-home">
+  <div class="notice">ข้อมูลที่นำเข้า<b>อยู่ในเบราว์เซอร์เครื่องนี้เท่านั้น ไม่ถูกส่งขึ้นเซิร์ฟเวอร์</b> เมื่อแก้ไขเสร็จให้กด “ส่งออก Excel” แล้วบันทึกทับไฟล์ใน OneDrive</div>
+  <div class="card">
+    <h2>1) นำเข้าข้อมูล</h2>
+    <ol class="muted" style="margin:0 0 10px;padding-left:20px">
+      <li>กด <b>ดาวน์โหลด Template</b> แล้วกรอกข้อมูลใน Excel (1 แถว = หนังสือ 1 ฉบับ) <b>ไม่ต้องกรอกเลขที่อ้างอิง</b> ระบบออกเลขให้เอง</li>
+      <li>ลากไฟล์ที่กรอกแล้วมาวางในกรอบด้านล่าง หรือไฟล์ <b>Data CF Bank*.xlsx</b> รูปแบบเดิมก็ได้</li>
+    </ol>
+    <div class="drop" id="drop">
+      ลากไฟล์ Excel มาวางที่นี่ (เลือกได้หลายไฟล์)<br>
+      <span class="muted">หรือคลิกเพื่อเลือกไฟล์ · ระบบล้างอักขระล่องหน (zero-width) ให้อัตโนมัติ</span>
+      <input type="file" id="fileIn" accept=".xlsx,.xls" multiple hidden>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <span class="muted">ถ้ามีรายการอยู่แล้ว ระบบจะถามว่าจะรวมเพิ่มหรือแทนที่ทั้งหมด</span>
+      <span class="grow"></span>
+      <button id="btnTplView">ดูตัวอย่าง Template</button>
+      <button id="btnTemplate">ดาวน์โหลด Template</button>
+      <button id="btnNew" class="pri">+ เพิ่มหนังสือใหม่</button>
+      <button id="btnExport">ส่งออก Excel</button>
+      <button id="btnSample">โหลดข้อมูลตัวอย่าง</button>
+      <button id="btnClear" class="danger">ล้างข้อมูลทั้งหมด</button>
+    </div>
+    <div id="importLog" class="muted" style="margin-top:8px"></div>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="card" style="margin-top:14px">
+    <h2>ต้องดำเนินการ</h2>
+    <div id="todo" class="muted">ยังไม่มีข้อมูล</div>
+  </div>
+  <div class="card">
+    <h2>ติดตามตามกลุ่มลูกค้า</h2>
+    <div class="tbl-wrap" style="max-height:none"><table class="t" id="groupTbl"></table></div>
+  </div>
+</section>
+
+<!-- ===== LIST ===== -->
+<section class="tab" id="tab-list">
+  <div class="card">
+    <div class="row">
+      <input id="q" class="grow" placeholder="ค้นหา: เลขอ้างอิง / ชื่อกิจการ / ธนาคาร / ผู้จัดทำ">
+      <select id="fGroup"><option value="">ทุกกลุ่มลูกค้า</option></select>
+      <select id="fStatus"><option value="">ทุกสถานะ</option></select>
+      <select id="fBank"><option value="">ทุกธนาคาร</option></select>
+      <select id="fPrep"><option value="">ทุกผู้จัดทำ</option></select>
+      <select id="fIssue"><option value="">ทุกรายการ</option><option value="error">มีข้อผิดพลาด</option><option value="warn">ต้องตรวจทาน</option><option value="clean">ผ่านทั้งหมด</option></select>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <span class="muted" id="listInfo"></span><span class="grow"></span>
+      <button id="btnSelAll" class="sm">เลือกทั้งหมดที่แสดง</button>
+      <button id="btnSelNone" class="sm">ไม่เลือก</button>
+      <button id="btnPrintSel" class="sm pri">พิมพ์ที่เลือก</button>
+    </div>
+  </div>
+  <div class="tbl-wrap"><table class="t" id="tbl"><thead><tr>
+    <th></th><th>เลขที่อ้างอิง</th><th>กลุ่ม</th><th>กิจการ</th><th>ธนาคาร</th><th>เลขที่บัญชีหักค่าบริการ</th><th>ผู้จัดทำ</th><th>สถานะ</th><th>วันที่ส่ง</th><th>ผลตรวจ</th><th></th>
+  </tr></thead><tbody></tbody></table></div>
+</section>
+
+<!-- ===== ISSUES ===== -->
+<section class="tab" id="tab-issues">
+  <div class="card">
+    <h2>ผลตรวจข้อมูล</h2>
+    <p class="muted">ข้อผิดพลาดต้องแก้ก่อนพิมพ์ ส่วนรายการตรวจทานให้ผู้สอบบัญชีพิจารณา</p>
+    <div id="globalIssues"></div>
+  </div>
+  <div class="tbl-wrap"><table class="t" id="issueTbl"><thead><tr><th>ระดับ</th><th>เลขที่อ้างอิง</th><th>กิจการ</th><th>ช่อง</th><th>รายละเอียด</th><th></th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<!-- ===== PRINT ===== -->
+<section class="tab" id="tab-print">
+  <div class="card">
+    <h2>พิมพ์แบบฟอร์มคำขอหนังสือยืนยันยอดธนาคาร</h2>
+    <div class="row">
+      <span id="printInfo" class="muted"></span><span class="grow"></span>
+      <label class="row">สิ่งที่จะพิมพ์ <select id="printMode">
+        <option value="letter">หนังสือเท่านั้น</option>
+        <option value="both">หนังสือ + เงื่อนไขธนาคาร (แนบท้ายแต่ละฉบับ)</option>
+        <option value="cond">เงื่อนไขธนาคารเท่านั้น</option></select></label>
+      <label class="row"><input type="checkbox" id="hlFields"> ไฮไลต์ช่องข้อมูล (แสดงบนจอเท่านั้น)</label>
+      <button id="btnDoPrint" class="pri">พิมพ์</button>
+      <button id="btnDoPdf" class="pri">บันทึก PDF</button>
+    </div>
+    <div id="printBlock" class="notice bad hidden" style="margin-top:10px"></div>
+    <h3>Checklist ก่อนส่ง (ตามกฎแต่ละธนาคาร)</h3>
+    <div id="checklist" class="muted">เลือกรายการจากแท็บ “รายการหนังสือ” แล้วกด “พิมพ์ที่เลือก”</div>
+    <p class="muted" style="margin-top:8px">กระดาษกำหนดเป็น <b>A4 แนวตั้ง</b> (210 × 297 มม.) ระยะขอบอยู่ในตัวหนังสือแล้ว ตอนพิมพ์ให้เลือก “ขนาดกระดาษ: A4” “ระยะขอบ: ไม่มี” และ “ขนาด: 100%” (ห้ามเลือกปรับให้พอดีหน้า) ฟอนต์ในหนังสือคือ Angsana New ซึ่งมีในเครื่อง Windows</p>
+  </div>
+  <div id="printArea"></div>
+</section>
+
+<!-- ===== RULES ===== -->
+<section class="tab" id="tab-rules">
+  <div class="card">
+    <h2>กฎการส่งและรับหนังสือยืนยันยอด แยกตามธนาคาร</h2>
+    <p class="muted">สรุปจาก “รายละเอียดการติดต่อสถาบันการเงินในการส่งหนังสือยืนยันยอด” (สิ่งที่ส่งมาด้วย 2 อัปเดต 1 ต.ค. 2568) และ “การรับหนังสือยืนยันยอดธนาคาร” (สิ่งที่ส่งมาด้วย 3 อัปเดต 6 ต.ค. 2568) ของสมาคมธนาคารไทย ก่อนใช้งานจริงให้ตรวจกับต้นฉบับอีกครั้ง</p>
+    <div class="notice warn"><b>หมายเหตุร่วม:</b> (1) ถ้ามีบัญชีหลายสาขาในธนาคารเดียวกัน ให้ส่งคำขอเพียงฉบับเดียว (2) ถ้าผู้ลงนามไม่ใช่กรรมการ ต้องเป็นผู้รับมอบอำนาจที่ยื่นหนังสือมอบอำนาจให้ธนาคารไว้แล้ว (3) ถ้าเปลี่ยนกรรมการผู้มีอำนาจลงนาม หรือธนาคารยังไม่เคยได้รับสำเนาบัตรประชาชนของกรรมการ ต้องแนบหนังสือรับรองกระทรวงพาณิชย์และสำเนาบัตรประชาชน</div>
+  </div>
+  <div class="tbl-wrap" style="max-height:none"><table class="t" id="rulesTbl"><thead><tr><th>ธนาคาร</th><th>ยื่นคำขอที่</th><th>ผู้ลงนาม</th><th>หนังสือรับรอง</th><th>ช่องทางตอบกลับ</th><th>อนุพันธ์/หลักประกัน</th><th>ซองตอบกลับ</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<!-- ===== SETTINGS ===== -->
+<section class="tab" id="tab-settings">
+  <div class="card">
+    <h2>รอบงานและผู้สอบบัญชี</h2>
+    <p class="muted">ค่าตั้งเหล่านี้บันทึกไว้ในเบราว์เซอร์เครื่องนี้</p>
+    <div class="grid" id="setForm">
+      <label class="f">งบการเงินสำหรับปีสิ้นสุดวันที่ (วว/ดด/พ.ศ.)<input class="thd" data-k="fyEnd" placeholder="31/12/2569"><span class="muted thd-show"></span></label>
+      <label class="f">ขอข้อมูล ณ วันที่ (วว/ดด/พ.ศ.)<input class="thd" data-k="asOf" placeholder="31/12/2569"><span class="muted thd-show"></span></label>
+      <label class="f">วันที่ในหนังสือ (วว/ดด/พ.ศ.)<input class="thd" data-k="letterDate" placeholder="02/01/2570"><span class="muted thd-show"></span></label>
+      <label class="f">รหัสนำหน้าเลขอ้างอิง<input data-k="refPrefix" placeholder="YRCF"></label>
+      <label class="f">เลขอ้างอิงล่าสุดที่ออกแล้วในรอบนี้<input id="counterIn" inputmode="numeric"><span class="muted" id="counterShow"></span></label>
+      <label class="f wide">รายชื่อกลุ่มลูกค้า (คั่นด้วยจุลภาค ใช้เป็นตัวเลือกใน Template และฟอร์ม)<input data-k="groups" placeholder="เช่น A1, A2, P2, P3"></label>
+      <label class="f">ชื่อ-นามสกุลผู้สอบบัญชี<input data-k="audName"></label>
+      <label class="f">บริษัท/สำนักงาน<input data-k="audFirm"></label>
+      <label class="f wide">ที่อยู่สำหรับจัดส่งเอกสาร (ต้องตรงกับที่อยู่บนซองตอบกลับ)<input data-k="audAddr"></label>
+      <label class="f">หมายเลขโทรศัพท์<input data-k="audPhone"></label>
+      <label class="f">อีเมล<input data-k="audEmail" placeholder="ควรเป็นอีเมลบริษัท เช่น audit@yrgroupth.com"></label>
+      <label class="f">ขนาดหัวเรื่อง (pt)<select data-k="titleSize"><option>14</option><option>16</option><option>18</option></select></label>
+      <label class="f">ช่องทางตอบกลับเริ่มต้น<select data-k="defChannel"><option value="">ไม่ติ๊ก (ให้ลูกค้าเลือก)</option><option value="post">ไปรษณีย์</option><option value="email">อีเมล</option></select></label>
+      <label class="row"><input type="checkbox" data-k="showLetterhead"> แสดงกรอบ “หัวจดหมายของนิติบุคคล”</label>
+      <label class="row"><input type="checkbox" data-k="showFyLine"> แสดงบรรทัด “งบการเงินสำหรับปีสิ้นสุดวันที่”</label>
+      <label class="row"><input type="checkbox" data-k="persist"> จำรายการหนังสือไว้ในเบราว์เซอร์นี้ (ไม่แนะนำบนเครื่องที่ใช้ร่วมกัน)</label>
+    </div>
+    <div id="setWarn" style="margin-top:10px"></div>
+  </div>
+</section>
+</main>
+
+<!-- ===== EDIT DIALOG ===== -->
+<dialog id="dlg">
+  <form method="dialog" id="editForm">
+    <div class="dh"><h2 id="dlgTitle">หนังสือยืนยันยอด</h2><span id="dlgMeta" style="margin-left:auto;font-size:12px;opacity:.85"></span></div>
+    <div class="db">
+      <div class="grid">
+        <label class="f">เลขที่อ้างอิง (ระบบออกให้)<input name="ref" readonly style="background:#f3f4f6"></label>
+        <label class="f">กลุ่มลูกค้า<input name="group" list="groupList" placeholder="เลือกหรือพิมพ์"></label>
+        <label class="f">คำนำหน้า<select name="prefix"></select></label>
+        <label class="f">ชื่อกิจการ (ไม่ต้องใส่คำนำหน้า)<input name="company" required></label>
+        <label class="f">เลขทะเบียนนิติบุคคล 13 หลัก<input name="taxId" inputmode="numeric" maxlength="17"></label>
+        <label class="f wide">ธนาคาร<select name="bank"></select></label>
+        <label class="f">สาขาที่ส่งหนังสือยืนยัน<input name="sendBranch" placeholder="เช่น สาขาโรบินสัน สระบุรี / สำนักงานใหญ่"></label>
+        <label class="f">วิธีชำระค่าธรรมเนียม<select name="feeMethod"><option value="account">หักบัญชี</option><option value="cash">เงินสด</option></select></label>
+        <label class="f">เลขที่บัญชีที่หักค่าบริการ<input name="feeAcc" inputmode="numeric"></label>
+        <label class="f">สาขาของบัญชีที่หักค่าบริการ<input name="feeBranch"></label>
+        <label class="f">ประเภทบัญชี<select name="accType"><option></option><option>ออมทรัพย์</option><option>กระแสรายวัน</option><option>ฝากประจำ</option></select></label>
+        <label class="f">ผู้ลงนามคนที่ 1<input name="signer1"></label>
+        <label class="f">ผู้ลงนามคนที่ 2 (ถ้ามี)<input name="signer2"></label>
+        <label class="f">ผู้จัดทำ<input name="preparer"></label>
+        <label class="f">ขอรับรองบัญชี<span class="row"><label class="row"><input type="checkbox" name="active"> Active</label><label class="row"><input type="checkbox" name="closed"> Closed</label></span></label>
+        <label class="f">ช่องทางตอบกลับ<select name="channel"><option value="">ไม่ติ๊ก</option><option value="post">ไปรษณีย์</option><option value="email">อีเมล</option></select></label>
+        <label class="f">สถานะ<select name="status"></select></label>
+        <label class="f">วันที่ส่งธนาคาร (วว/ดด/พ.ศ.)<input class="thd" name="sentDate" placeholder="05/01/2570"><span class="muted thd-show"></span></label>
+        <label class="f">เลขพัสดุ / Tracking<input name="tracking"></label>
+        <label class="f">วันที่ได้รับตอบ (วว/ดด/พ.ศ.)<input class="thd" name="recvDate" placeholder="20/01/2570"><span class="muted thd-show"></span></label>
+        <label class="f wide">หมายเหตุ<input name="note"></label>
+      </div>
+      <div id="dlgIssues" style="margin-top:12px"></div>
+      <div id="dlgRules" style="margin-top:12px"></div>
+    </div>
+    <div class="df">
+      <button type="button" id="btnDel" class="danger" style="margin-right:auto">ลบรายการ</button>
+      <button type="button" id="btnFixBank" class="hidden">แก้ชื่อธนาคารเป็นชื่อมาตรฐาน</button>
+      <button value="cancel" formnovalidate>ยกเลิก</button>
+      <button value="save" class="pri" id="btnSave">บันทึก</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="tplDlg" style="width:min(1100px,96vw)">
+  <form method="dialog">
+    <div class="dh"><h2>ตัวอย่าง Template สำหรับกรอกหลายรายการ</h2></div>
+    <div class="db" id="tplBody"></div>
+    <div class="df"><button value="close">ปิด</button><button type="button" class="pri" id="btnTplDl">ดาวน์โหลด Template</button></div>
+  </form>
+</dialog>
+<dialog id="impDlg" style="width:min(560px,94vw)">
+  <form method="dialog">
+    <div class="dh"><h2>นำเข้าไฟล์</h2></div>
+    <div class="db" id="impDlgBody"></div>
+    <div class="df"><button value="cancel">ยกเลิก</button><button value="replace" class="danger">แทนที่ทั้งหมด</button><button value="merge" class="pri">รวมเพิ่ม</button></div>
+  </form>
+</dialog>
+<datalist id="groupList"></datalist>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+/* ================= Utilities ================= */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ZW=/[​-‍⁠﻿]/g;
+let zwCleaned=0;
+function clean(v){
+  if(v==null) return "";
+  let s=String(v);
+  const m=s.match(ZW); if(m) zwCleaned+=m.length;
+  return s.replace(ZW,"").replace(/ /g," ").replace(/\s+/g," ").trim();
+}
+const digits=s=>String(s??"").replace(/\D/g,"");
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),2600)}
+function thDate(iso){ if(!iso) return ""; const d=new Date(iso+"T00:00:00"); if(isNaN(d)) return iso; return d.toLocaleDateString("th-TH",{day:"numeric",month:"long",year:"numeric"}); }
+function thShort(iso){ if(!iso) return ""; const d=new Date(iso+"T00:00:00"); if(isNaN(d)) return iso; return d.toLocaleDateString("th-TH",{day:"numeric",month:"short",year:"numeric"}); }
+/* วันที่แบบ วว/ดด/ปปปป (พ.ศ.) <-> ISO (ค.ศ.) ที่ใช้เก็บภายใน */
+function isoToTh(iso){ const m=String(iso||"").match(/^(\d{4})-(\d{2})-(\d{2})$/); return m?`${m[3]}/${m[2]}/${+m[1]+543}`:""; }
+function thToIso(s){
+  s=String(s??"").trim(); if(!s) return "";
+  if(/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+  const m=s.match(/^(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{2,4})$/); if(!m) return null;
+  let y=+m[3]; if(y<100) y+=2500; if(y>2400) y-=543;
+  const d=new Date(y,+m[2]-1,+m[1]); if(d.getMonth()!==+m[2]-1||d.getDate()!==+m[1]) return null;
+  return `${y}-${String(+m[2]).padStart(2,"0")}-${String(+m[1]).padStart(2,"0")}`;
+}
+function showThd(inp){ const sp=inp.parentElement.querySelector(".thd-show"); if(!sp) return; const iso=thToIso(inp.value);
+  sp.textContent=iso===null?"⚠ รูปแบบวันที่ไม่ถูกต้อง (วว/ดด/พ.ศ.)":iso?thDate(iso):""; sp.style.color=iso===null?"var(--bad)":""; }
+const todayISO=()=>new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+function daysSince(iso){ if(!iso) return null; return Math.floor((Date.now()-new Date(iso+"T00:00:00"))/864e5); }
+function excelDateToISO(v){
+  if(v==null||v==="") return "";
+  const fixY=iso=>{ const y=+iso.slice(0,4); return y>2400?`${y-543}${iso.slice(4)}`:iso; }; // ปี พ.ศ. ที่ Excel เก็บเป็นปี ค.ศ.
+  if(v instanceof Date && !isNaN(v)) return fixY(new Date(v.getTime()-v.getTimezoneOffset()*6e4).toISOString().slice(0,10));
+  if(typeof v==="number"){ const d=XLSX.SSF.parse_date_code(v); if(d) return fixY(`${d.y}-${String(d.m).padStart(2,"0")}-${String(d.d).padStart(2,"0")}`); }
+  const s=String(v).trim(); if(/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0,10);
+  return thToIso(s)||"";
+}
+/* Thai 13-digit ID / juristic ID check digit (mod 11) */
+function thaiIdValid(id){ if(!/^\d{13}$/.test(id)) return false; let s=0; for(let i=0;i<12;i++) s+=+id[i]*(13-i); return (11-s%11)%10===+id[12]; }
+
+/* ================= Master data ================= */
+const STATUSES=["ร่าง","รอลูกค้าลงนาม","ส่งธนาคารแล้ว","ได้รับตอบแล้ว","กระทบยอดแล้ว","ยกเลิก"];
+const PREFIXES=[
+  {v:"บจก.",full:n=>/จำกัด/.test(n)?`บริษัท ${n}`:`บริษัท ${n} จำกัด`,abbr:"บริษัทฯ",signer:"กรรมการ"},
+  {v:"บมจ.",full:n=>/จำกัด/.test(n)?`บริษัท ${n}`:`บริษัท ${n} จำกัด (มหาชน)`,abbr:"บริษัทฯ",signer:"กรรมการ"},
+  {v:"หจก.",full:n=>`ห้างหุ้นส่วนจำกัด ${n}`,abbr:"ห้างหุ้นส่วนฯ",signer:"หุ้นส่วนผู้จัดการ"},
+  {v:"ห้างหุ้นส่วนจำกัด",full:n=>`ห้างหุ้นส่วนจำกัด ${n}`,abbr:"ห้างหุ้นส่วนฯ",signer:"หุ้นส่วนผู้จัดการ"},
+  {v:"ห้างหุ้นส่วนสามัญนิติบุคคล",full:n=>`ห้างหุ้นส่วนสามัญนิติบุคคล ${n}`,abbr:"ห้างหุ้นส่วนฯ",signer:"หุ้นส่วนผู้จัดการ"},
+  {v:"สมาคม",full:n=>/^สมาคม/.test(n)?n:`สมาคม${n}`,abbr:"สมาคมฯ",signer:"กรรมการสมาคม"},
+  {v:"มูลนิธิ",full:n=>/^มูลนิธิ/.test(n)?n:`มูลนิธิ${n}`,abbr:"มูลนิธิฯ",signer:"กรรมการมูลนิธิ"},
+];
+const prefixInfo=p=>PREFIXES.find(x=>x.v===p)||(/^บริษัท/.test(p)?PREFIXES[0]:{v:p,full:n=>`${p} ${n}`.trim(),abbr:"บริษัทฯ",signer:"กรรมการ"});
+
+/* email policy: any | corporate | limited | none */
+const BANKS=[
+ {code:"BBL",name:"ธนาคาร กรุงเทพ จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สาขาของธนาคารที่เป็นเจ้าของบัญชีที่ตัดค่าธรรมเนียม",
+  signer:"กรรมการผู้มีอำนาจตามหนังสือรับรอง หรือผู้มีอำนาจสั่งจ่ายบัญชีที่หักค่าธรรมเนียม",directorOnly:false,
+  dbd:"ไม่ต้องใช้ (ยกเว้นกรณีหมายเหตุ 3)",dbdReq:false,
+  reply:"จดหมาย / อีเมล อีเมลใช้ได้เฉพาะรายการที่ออกจากระบบอัตโนมัติ และลูกค้านิติบุคคลไทยที่มีเลข 13 หลัก",email:"limited",
+  deriv:"ทำหนังสือแยก 1) คำขอตราสารอนุพันธ์ 2) คำขอด้านหลักประกัน ส่งผ่านสาขาเจ้าของบัญชี",derivSep:true,
+  env:"ต้องแนบซอง พิมพ์ชื่อผู้สอบบัญชี ซองมาตรฐาน แสตมป์ขั้นต่ำ 5 บาท · รับด้วยตนเองได้เฉพาะ ม.ค.–พ.ค."},
+ {code:"KTB",name:"ธนาคาร กรุงไทย จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"ทุกสาขา หรือทีมสนับสนุนงานสาขา (งานหนังสือรับรองยอด) อาคารถนนศรีอยุธยา · ลูกค้ารายใหญ่ยื่นผ่าน RM",
+  signer:"กรรมการผู้มีอำนาจลงนามตามหนังสือรับรองเท่านั้น",directorOnly:true,
+  dbd:"ไม่ต้องใช้",dbdReq:false,
+  reply:"จดหมาย / อีเมล อีเมลใช้ได้เฉพาะรายการที่ออกโดยสำนักงานใหญ่",email:"limited",
+  deriv:"ทำหนังสือแยกรายฉบับ: ตราสารอนุพันธ์ 1 ฉบับ และหลักประกัน 1 ฉบับ แต่ละฉบับแนบซอง",derivSep:true,
+  env:"ต้องแนบซอง ชื่อและที่อยู่ต้องตรงกับใบคำขอ แสตมป์ตามน้ำหนัก (ธรรมดา 20–100 ก. ขั้นต่ำ 11 บาท)"},
+ {code:"BAY",name:"ธนาคาร กรุงศรีอยุธยา จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สำนักงานใหญ่ ฝ่ายปฏิบัติการสินเชื่อ ชั้น 5 หรือสาขาเจ้าของบัญชีที่ตัดค่าธรรมเนียม",
+  signer:"กรรมการผู้มีอำนาจตามหนังสือรับรอง หรือผู้มีอำนาจสั่งจ่ายบัญชีที่หักค่าธรรมเนียม",directorOnly:false,
+  dbd:"ไม่ต้องใช้ แต่ต้องกรอกคำขอครบถ้วนและลงนามโดยผู้มีอำนาจ",dbdReq:false,
+  reply:"จดหมาย / อีเมล ถ้าไม่ระบุจะส่งทางอีเมล รับได้ทั้งอีเมลนิติบุคคลและอีเมลทั่วไป",email:"any",
+  deriv:"ทำหนังสือแยก ส่งฝ่ายปฏิบัติการธุรกรรม Rates สายงานปฏิบัติการด้านโกลบอลมาร์เก็ตส์",derivSep:true,
+  env:"ต้องแนบซอง พิมพ์ชื่อผู้รับ ซองมาตรฐาน แสตมป์ครบ และระบุชื่อ เบอร์ อีเมลของผู้สอบบัญชี"},
+ {code:"KBANK",name:"ธนาคาร กสิกรไทย จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"ทุกสาขา หรือ RM (ยกเลิกช่องทางส่งไปสำนักงานใหญ่ตั้งแต่ปี 2561)",
+  signer:"กรรมการผู้มีอำนาจตามหนังสือรับรอง หรือผู้มีอำนาจสั่งจ่ายบัญชีที่หักค่าธรรมเนียม",directorOnly:false,
+  dbd:"ไม่ต้องใช้ แต่ต้องกรอกคำขอครบถ้วน",dbdReq:false,
+  reply:"จดหมาย / อีเมล ส่งอีเมลให้เฉพาะผู้สอบที่ใช้อีเมลบริษัท ถ้าเป็น gmail หรือ hotmail จะตอบเป็นจดหมาย",email:"corporate",
+  deriv:"ไม่ต้องทำแยก (ตอบรวมในหนังสือยืนยันยอด)",derivSep:false,
+  env:"ไม่ต้องแนบซอง ให้พิมพ์ชื่อผู้สอบ ที่อยู่ และเบอร์โทรไว้ในจดหมายขอ"},
+ {code:"KKP",name:"ธนาคาร เกียรตินาคินภัทร จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สำนักงานใหญ่ ฝ่ายปฏิบัติการชำระเงิน อาคารเคเคพี ทาวเวอร์ ตึก B ชั้น 24",
+  signer:"กรรมการผู้มีอำนาจตามหนังสือรับรอง หรือผู้มีอำนาจสั่งจ่ายบัญชีที่หักค่าธรรมเนียม",directorOnly:false,
+  dbd:"ต้องใช้",dbdReq:true,
+  reply:"จดหมาย / อีเมล ถ้าระบุอีเมล ธนาคารจะตอบทางอีเมลเท่านั้น (เอกสารอิเล็กทรอนิกส์ไม่มีลายมือชื่อ)",email:"any",
+  deriv:"ไม่ต้องทำแยก",derivSep:false,
+  env:"ต้องแนบซอง ขนาด 9.25×4.25 นิ้ว แสตมป์ขั้นต่ำ 6 บาท"},
+ {code:"CIMBT",name:"ธนาคาร ซีไอเอ็มบี ไทย จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สาขาทั่วประเทศ หรือสำนักงานใหญ่ Domestic Banking Operations",
+  signer:"ผู้มีอำนาจสั่งจ่ายบัญชีที่หักค่าธรรมเนียม หรือกรรมการตามหนังสือรับรอง",directorOnly:false,
+  dbd:"ต้องใช้เฉพาะกรณีไม่มีบัญชีเงินฝากกับธนาคาร",dbdReq:false,
+  reply:"จดหมาย / อีเมล ส่งอีเมลให้เฉพาะอีเมลบริษัท ถ้าส่งอีเมลแล้วจะไม่ส่งจดหมาย",email:"corporate",
+  deriv:"ไม่ต้องทำแยก",derivSep:false,
+  env:"ต้องแนบซอง ชื่อและที่อยู่ตรงใบคำขอ แสตมป์ธรรมดาขั้นต่ำ 6 บาท"},
+ {code:"TTB",name:"ธนาคาร ทหารไทยธนชาต จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สาขาเจ้าของบัญชีที่หักค่าธรรมเนียม หรือสำนักงานใหญ่ จัดการข้อมูลลูกค้า ชั้น 11 อาคาร B (วงเล็บมุมซองว่า Audit confirm report)",
+  signer:"กรรมการผู้มีอำนาจตามหนังสือรับรอง หรือผู้มีอำนาจสั่งจ่ายบัญชีที่หักค่าธรรมเนียม",directorOnly:false,
+  dbd:"ต้องใช้",dbdReq:true,
+  reply:"จดหมาย / อีเมล ส่งอีเมลให้เฉพาะอีเมลบริษัท",email:"corporate",
+  deriv:"ไม่ต้องทำแยก",derivSep:false,
+  env:"ต้องแนบซองมาตรฐาน จ่าหน้าซอง ติดแสตมป์ (ห้ามติดอากรแสตมป์) ขั้นต่ำ 5–6 บาท"},
+ {code:"TISCO",name:"ธนาคาร ทิสโก้ จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"ทุกสาขา หรือสำนักงานใหญ่ หน่วยงานบัญชี อาคารทิสโก้ทาวเวอร์ ชั้น 7",
+  signer:"ผู้มีอำนาจสั่งจ่ายบัญชีที่หักค่าธรรมเนียม หรือกรรมการ (แนบหนังสือรับรองอายุไม่เกิน 6 เดือน และสำเนาบัตรประชาชนที่รับรองสำเนาแล้ว)",directorOnly:false,
+  dbd:"ต้องใช้",dbdReq:true,
+  reply:"จดหมายเท่านั้น",email:"none",
+  deriv:"ไม่มีธุรกรรมตราสารอนุพันธ์",derivSep:false,
+  env:"ต้องแนบซอง ชื่อและที่อยู่ตรงกับคำขอ แสตมป์ตามน้ำหนัก"},
+ {code:"TCR",name:"ธนาคาร ไทยเครดิต จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สำนักงานใหญ่ หน่วยงานบัญชีและภาษี อาคารไทยประกันชีวิต 1/1 ชั้น 5",
+  signer:"กรรมการผู้มีอำนาจตามหนังสือรับรอง หรือผู้มีอำนาจสั่งจ่ายบัญชีที่หักค่าธรรมเนียม",directorOnly:false,
+  dbd:"ต้องใช้",dbdReq:true,
+  reply:"จดหมาย / อีเมลของผู้สอบบัญชี",email:"any",
+  deriv:"ไม่มีธุรกรรมตราสารอนุพันธ์",derivSep:false,
+  env:"ต้องแนบซอง แสตมป์ธรรมดาขั้นต่ำ 6 บาท"},
+ {code:"SCB",name:"ธนาคาร ไทยพาณิชย์ จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สาขาหลักที่มีธุรกรรม",
+  signer:"กรรมการผู้มีอำนาจตามหนังสือรับรอง หรือผู้มีอำนาจสั่งจ่ายบัญชีที่หักค่าธรรมเนียม",directorOnly:false,
+  dbd:"ต้องใช้",dbdReq:true,
+  reply:"จดหมายเท่านั้น (ไม่ตอบทางอีเมลตั้งแต่ 15 ม.ค. 2564)",email:"none",
+  deriv:"ไม่ต้องทำแยก",derivSep:false,
+  env:"ต้องแนบซอง ชื่อและที่อยู่ตรงใบคำขอ แสตมป์ธรรมดาขั้นต่ำ 5 บาท"},
+ {code:"UOB",name:"ธนาคาร ยูโอบี จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สาขาทั่วประเทศ หรือสำนักงานใหญ่ ฝ่าย RRIC อาคารสาทร ชั้น 16",
+  signer:"กรรมการผู้มีอำนาจลงนามตามหนังสือรับรองเท่านั้น",directorOnly:true,
+  dbd:"ไม่ต้องใช้ (ยกเว้นกรณีหมายเหตุ 3)",dbdReq:false,
+  reply:"จดหมาย (หนังสือออกจากระบบ ไม่มีลายมือชื่อ)",email:"none",
+  deriv:"ไม่ต้องทำแยก",derivSep:false,
+  env:"ต้องแนบซอง ชื่อผู้รับตรงใบคำขอ แสตมป์ขั้นต่ำ 10 บาท"},
+ {code:"LHB",name:"ธนาคาร แลนด์ แอนด์ เฮ้าส์ จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สำนักงานใหญ่ ฝ่ายปฏิบัติการธนาคาร ชั้น 31 อาคารคิวเฮ้าส์ ลุมพินี",
+  signer:"ผู้มีอำนาจเบิกถอนตามตัวอย่างลายมือชื่อที่ให้ไว้กับธนาคาร (ระบุชื่อ-นามสกุลให้ชัดเจน)",directorOnly:false,
+  dbd:"ไม่ระบุ",dbdReq:false,
+  reply:"จดหมาย / อีเมล ธนาคารขอให้รับทางอีเมล และถ้าส่งอีเมลแล้วจะไม่ส่งต้นฉบับ",email:"any",
+  deriv:"ไม่ต้องทำแยก",derivSep:false,
+  env:"ต้องแนบซอง ชื่อตรงแบบฟอร์มคำขอ แสตมป์ครบ"},
+ {code:"ICBC",name:"ธนาคาร ไอซีบีซี (ไทย) จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สาขาที่ทำธุรกรรม หรือสำนักงานใหญ่ ฝ่ายบัญชี เอ็มโพเรียมทาวเวอร์",
+  signer:"กรรมการตามหนังสือรับรอง / ผู้รับมอบอำนาจ (แสดงหนังสือมอบอำนาจทุกครั้ง) / ผู้มีอำนาจเบิกถอนตามตัวอย่างลายมือชื่อ",directorOnly:false,
+  dbd:"ต้องใช้",dbdReq:true,
+  reply:"จดหมาย / อีเมล อีเมลต้องเป็นอีเมลในนามบริษัทของผู้สอบบัญชีเท่านั้น",email:"corporate",
+  deriv:"ทำหนังสือแยก ส่งฝ่ายบัญชี สำนักงานใหญ่",derivSep:true,
+  env:"ต้องแนบซอง แสตมป์ธรรมดาขั้นต่ำ 6 บาท"},
+ {code:"SCBT",name:"ธนาคาร สแตนดาร์ดชาร์เตอร์ด (ไทย) จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สำนักงานใหญ่ แผนก CM-Enablement (ASU) ชั้น 14 ถนนวิทยุ · แบบฟอร์มและข้อมูลต้องเป็นภาษาอังกฤษ",
+  signer:"กรรมการตามหนังสือรับรอง หรือผู้รับมอบอำนาจตามหนังสือมอบอำนาจที่ยื่นไว้กับธนาคาร",directorOnly:false,
+  dbd:"ไม่ต้องใช้",dbdReq:false,
+  reply:"อีเมลเท่านั้นถ้าระบุอีเมล (ไม่มีลายมือชื่อ) ถ้าไม่ระบุจะส่งไปรษณีย์",email:"any",
+  deriv:"ไม่ต้องทำ (ข้อมูลรวมอยู่ในหนังสือยืนยันยอด)",derivSep:false,
+  env:"ต้องแนบซอง ที่อยู่ตรงกับใบคำขอ"},
+ {code:"BOC",name:"ธนาคาร แห่งประเทศจีน (ไทย) จำกัด (มหาชน)",acc:[10],tba:1,
+  send:"สาขาที่เปิดบัญชี",
+  signer:"ตามเงื่อนไขที่ให้ไว้กับธนาคาร หรือกรรมการตามหนังสือรับรอง",directorOnly:false,
+  dbd:"ต้องใช้ (หนังสือรับรองอายุไม่เกิน 1 เดือน)",dbdReq:true,
+  reply:"จดหมาย",email:"none",
+  deriv:"-",derivSep:false,
+  env:"ต้องแนบซอง ชื่อผู้รับตรงใบคำขอ แสตมป์ครบ"},
+ /* ไม่อยู่ในตารางสมาคมธนาคารไทย */
+ {code:"GSB",name:"ธนาคาร ออมสิน",acc:[12],tba:0},
+ {code:"BAAC",name:"ธนาคาร เพื่อการเกษตรและสหกรณ์การเกษตร",acc:[12],tba:0},
+ {code:"GHB",name:"ธนาคาร อาคารสงเคราะห์",acc:[12],tba:0},
+ {code:"IBANK",name:"ธนาคาร อิสลามแห่งประเทศไทย",acc:[10],tba:0},
+ {code:"SMEB",name:"ธนาคาร พัฒนาวิสาหกิจขนาดกลางและขนาดย่อมแห่งประเทศไทย",acc:[10],tba:0},
+ {code:"EXIM",name:"ธนาคาร เพื่อการส่งออกและนำเข้าแห่งประเทศไทย",acc:[10],tba:0},
+];
+const bankKey=s=>clean(s).replace(/ธนาคาร|จำกัด|มหาชน|บมจ\.?|[\s().]/g,"").toLowerCase();
+const BANK_BY_KEY=new Map(BANKS.map(b=>[bankKey(b.name),b]));
+const extraBanks=new Set(); // names from an imported Master sheet
+function findBank(name){ return BANK_BY_KEY.get(bankKey(name))||null; }
+const GENERIC_MAIL=/@(gmail|hotmail|outlook|live|yahoo|icloud)\./i;
+
+/* ================= State ================= */
+const LS_SET="cfbank.settings.v1", LS_REC="cfbank.records.v1";
+const fyDefault=new Date().getMonth()>=9?new Date().getFullYear():new Date().getFullYear()-1;
+const DEFAULT_SET={fyEnd:`${fyDefault}-12-31`,asOf:`${fyDefault}-12-31`,letterDate:todayISO(),refPrefix:"YRCF",
+  audName:"",audFirm:"",audAddr:"",audPhone:"",audEmail:"",titleSize:"14",defChannel:"",showLetterhead:true,showFyLine:true,persist:false,
+  groups:"",counters:{}};
+let S=loadSettings();
+let R=[];             // records
+let printSel=new Set();
+let dirty=false;
+let editIdx=-1;
+
+function safeLS(fn,fallback){try{return fn()}catch(e){return fallback}}
+function loadSettings(){ return Object.assign({},DEFAULT_SET,safeLS(()=>JSON.parse(localStorage.getItem(LS_SET)||"{}"),{})); }
+function saveSettings(){ safeLS(()=>localStorage.setItem(LS_SET,JSON.stringify(S))); }
+function persistRecords(){
+  if(S.persist) safeLS(()=>localStorage.setItem(LS_REC,JSON.stringify({R})));
+  else safeLS(()=>localStorage.removeItem(LS_REC));
+}
+function restoreRecords(){
+  if(!S.persist) return;
+  const d=safeLS(()=>JSON.parse(localStorage.getItem(LS_REC)||"null"),null);
+  if(d){ R=d.R||[]; }
+}
+function markDirty(){ dirty=true; persistRecords(); }
+window.addEventListener("beforeunload",e=>{ if(dirty&&R.length&&!S.persist){ e.preventDefault(); e.returnValue=""; } });
+
+/* ผู้ใช้ที่ล็อกอิน: Cloudflare Access ยืนยันตัวตนด้วยอีเมลองค์กรก่อนเปิดหน้าเว็บ แล้วหน้าเว็บอ่านชื่อและอีเมลจาก /cdn-cgi/access/get-identity */
+let ME=null;
+async function loadIdentity(){
+  const h=location.hostname;
+  if(location.protocol!=="https:"||h==="localhost"||h==="127.0.0.1") return; // ใช้ในเครื่อง: ไม่มีระบบล็อกอิน
+  try{
+    const r=await fetch("/cdn-cgi/access/get-identity",{credentials:"include",cache:"no-store"});
+    if(!r.ok) return;
+    const j=await r.json();
+    if(j&&j.email){ ME={email:String(j.email).toLowerCase(),name:j.name||j.email}; showIdentity(); }
+  }catch(e){}
+}
+function showIdentity(){
+  const el=$("#whoami"); if(!ME){ el.classList.add("hidden"); return; }
+  el.innerHTML=`👤 ${esc(ME.name)}${ME.name!==ME.email?` <span style="opacity:.8">(${esc(ME.email)})</span>`:""}<a href="/cdn-cgi/access/logout">ออกจากระบบ</a>`;
+  el.classList.remove("hidden");
+}
+/* บันทึกว่าใครสร้าง/แก้ไขรายการ (ใช้ได้เมื่อล็อกอินผ่านอีเมลองค์กร) */
+function touch(rec){
+  const who=ME?ME.email:"";
+  if(!rec.createdBy) rec.createdBy=who;
+  rec.updatedBy=who; rec.updatedAt=todayISO();
+  return rec;
+}
+function blankRecord(){ return {ref:"",group:"",feeMethod:"account",prefix:"บจก.",company:"",taxId:"",bank:"",sendBranch:"",feeAcc:"",feeBranch:"",accType:"",signer1:"",signer2:"",
+  preparer:"",status:"ร่าง",sentDate:"",tracking:"",recvDate:"",note:"",active:true,closed:true,channel:S.defChannel||"",file:"(กรอกในระบบ)"}; }
+
+/* ================= Excel mapping ================= */
+const COLS=[ // [key, header, aliases]
+ ["ref","เลขที่อ้างอิง",["เลขที่เอกสาร"]],["group","กลุ่มลูกค้า",["กลุ่ม"]],["prefix","คำนำหน้า"],["company","ชื่อบริษัท",["ชื่อกิจการ"]],["taxId","เลขนิติบุคคล",["เลขทะเบียนนิติบุคคล"]],
+ ["bank","ธนาคาร"],["sendBranch","สาขาที่ส่งหนังสือยืนยัน"],["feeMethod","วิธีชำระค่าธรรมเนียม"],["feeAcc","เลขที่บัญชีที่หักค่าบริการ"],["feeBranch","สาขา"],["accType","ประเภทบัญชี"],
+ ["signer1","ผู้ลงนามคนที่ 1",["ผู้ลงนามคนที่_1"]],["signer2","ผู้ลงนามคนที่ 2",["ผู้ลงนามคนที่_2"]],
+ ["preparer","ผู้จัดทำ"],["status","สถานะ"],["active","ขอรับรอง Active"],["closed","ขอรับรอง Closed"],["channel","ช่องทางตอบกลับ"],
+ ["sentDate","วันที่ส่ง"],["tracking","เลขพัสดุ"],["recvDate","วันที่ได้รับ"],["note","หมายเหตุ"],
+ ["createdBy","สร้างโดย"],["updatedBy","แก้ไขล่าสุดโดย"],["updatedAt","แก้ไขล่าสุดวันที่"],
+];
+const hdrNorm=s=>clean(s).replace(/[\s_]/g,"");
+function headerMap(row){
+  const m={};
+  row.forEach((h,i)=>{ const n=hdrNorm(h); if(!n) return;
+    for(const [k,hd,al] of COLS){ if([hd,...(al||[])].some(x=>hdrNorm(x)===n)){ if(!(k in m)) m[k]=i; } } });
+  return m;
+}
+const yes=v=>{ const s=clean(v).toLowerCase(); return s===""?null:!["0","no","false","ไม่","n","-"].includes(s); };
+const chanIn=v=>{ const s=clean(v); return /ไปรษณีย์|post/i.test(s)?"post":/อีเมล|email|e-mail/i.test(s)?"email":""; };
+const chanOut=v=>v==="post"?"ไปรษณีย์":v==="email"?"อีเมล":"";
+
+function askImportMode(files){
+  const dlg=$("#impDlg");
+  $("#impDlgBody").innerHTML=`<p style="margin-top:0">ตอนนี้มี <b>${R.length} รายการ</b> อยู่ในระบบ จะนำเข้า ${files.map(f=>`<b>${esc(f.name)}</b>`).join(", ")} แบบไหน</p>
+    <ul class="issue-list">
+      <li><b>รวมเพิ่ม:</b> รายการใหม่ได้เลขอ้างอิงใหม่ ส่วนแถวที่เป็นกิจการ (เลขนิติบุคคล) และธนาคารเดียวกับรายการเดิม จะ<b>อัปเดตรายการเดิม</b> โดยคงเลขอ้างอิงและสถานะเดิม ไม่เพิ่มซ้ำ</li>
+      <li><b>แทนที่ทั้งหมด:</b> ลบ ${R.length} รายการเดิมในเบราว์เซอร์ แล้วใช้ข้อมูลจากไฟล์แทน เลขอ้างอิงใหม่จะรันต่อจากเลขล่าสุด ไม่ย้อนกลับไปใช้เลขเดิม (ไฟล์ใน OneDrive ไม่ถูกแตะ)</li>
+    </ul>`;
+  dlg.returnValue="";
+  return new Promise(res=>{ dlg.addEventListener("close",()=>res(dlg.returnValue||"cancel"),{once:true}); dlg.showModal(); });
+}
+async function importFiles(files){
+  let mode="merge";
+  if(R.length){ mode=await askImportMode(files); if(mode==="cancel") return; }
+  if(mode==="replace"){ R=[]; printSel.clear(); }
+  const log=[]; zwCleaned=0;
+  for(const f of files){
+    try{
+      const wb=XLSX.read(await f.arrayBuffer(),{type:"array",cellDates:true});
+      let nData=0, newRefs=[], skipped=[], renum=[], updated=[], skipReg=false;
+      for(const sn of wb.SheetNames){
+        if(/^(คำอธิบาย|รายการ)$/.test(sn.trim())) continue; // ชีตประกอบของ Template
+        const rows=XLSX.utils.sheet_to_json(wb.Sheets[sn],{header:1,raw:true,defval:""});
+        if(/^master$/i.test(sn.trim())){ rows.slice(1).forEach(r=>{ const b=clean(r[0]); if(b && !findBank(b)) extraBanks.add(b); }); continue; }
+        const hi=rows.findIndex(r=>r.some(c=>/^(เลขที่อ้างอิง|เลขที่เอกสาร|ชื่อบริษัท|ชื่อกิจการ)$/.test(clean(c))));
+        if(hi<0) continue;
+        const m=headerMap(rows[hi]);
+        if(!("bank" in m)){ skipReg=true; continue; } // ไฟล์ทะเบียนรายชื่อ ไม่ใช้แล้ว ระบบรันเลขเอง
+        for(const r of rows.slice(hi+1)){
+          const g=k=>k in m? r[m[k]] : "";
+          if(!clean(g("company")) && !clean(g("bank")) && !clean(g("taxId"))) continue; // แถวว่าง/แถวเก่าที่ไม่มีข้อมูล
+          const rec=blankRecord();
+          for(const [k] of COLS){ if(!(k in m)) continue; const v=g(k);
+            if(k==="active"||k==="closed"){ const y=yes(v); if(y!==null) rec[k]=y; }
+            else if(k==="channel") rec[k]=chanIn(v);
+            else if(k==="feeMethod") rec[k]=/เงินสด|cash/i.test(clean(v))?"cash":"account";
+            else if(k==="sentDate"||k==="recvDate"||k==="updatedAt") rec[k]=excelDateToISO(v);
+            else if((k==="taxId"||k==="feeAcc") && typeof v==="number") { rec[k]=String(v); rec["_"+k+"Num"]=true; }
+            else rec[k]=clean(v);
+          }
+          if(!STATUSES.includes(rec.status)) rec.status="ร่าง";
+          rec.file=f.name;
+          if(!rec.ref){ // แถวจาก Template: กิจการ+ธนาคารเดิม = หนังสือฉบับเดิม (1 ธนาคารส่ง 1 ฉบับ) → อัปเดต ไม่เพิ่มซ้ำ
+            const tid=digits(rec.taxId);
+            const ex=tid && R.find(x=>digits(x.taxId)===tid && bankKey(x.bank)===bankKey(rec.bank));
+            if(ex){ const keep={ref:ex.ref,status:ex.status,sentDate:ex.sentDate,recvDate:ex.recvDate,tracking:ex.tracking,note:ex.note||rec.note,createdBy:ex.createdBy};
+              Object.assign(ex,rec,keep); touch(ex); updated.push(ex.ref); continue; }
+          }
+          const same=rec.ref && R.find(x=>x.ref===rec.ref);
+          if(same && digits(same.taxId)===digits(rec.taxId) && bankKey(same.bank)===bankKey(rec.bank)){ skipped.push(rec.ref); continue; }
+          if(!rec.ref || same || !refRegex().test(rec.ref)){
+            const old=rec.ref; rec.ref=issueRef(); newRefs.push(rec.ref);
+            if(old){ renum.push(`${old}→${rec.ref}`); rec.note=[rec.note,`เลขเดิม ${old}`].filter(Boolean).join(" · "); }
+          } else bumpCounter(rec.ref);
+          if(!rec.updatedAt) touch(rec); // แถวใหม่จาก Template; ไฟล์ส่งออกเดิมคงชื่อผู้แก้ไขเดิมไว้
+          R.push(rec); nData++;
+        }
+      }
+      log.push(`✔ ${esc(f.name)}: เพิ่มหนังสือ ${nData} รายการ`
+        +(newRefs.length?` · ออกเลขใหม่ ${newRefs.length} เลข (${esc(newRefs[0])}${newRefs.length>1?" ถึง "+esc(newRefs[newRefs.length-1]):""})`:"")
+        +(updated.length?` · อัปเดตรายการเดิม ${updated.length} รายการ (${esc(updated.join(", "))})`:"")
+        +(skipped.length?` · ข้ามรายการที่มีอยู่แล้ว ${skipped.length} รายการ`:"")
+        +(renum.length?` · เลขซ้ำหรือรูปแบบไม่ตรง จึงออกเลขใหม่: ${esc(renum.join(", "))}`:"")
+        +(skipReg?" · ข้ามชีตทะเบียนรายชื่อ (ระบบรันเลขเอง)":""));
+    }catch(e){ log.push(`✖ ${esc(f.name)}: อ่านไฟล์ไม่ได้ (${esc(e.message)})`); }
+  }
+  if(zwCleaned) log.push(`ล้างอักขระล่องหน ${zwCleaned} ตัวแล้ว`);
+  if(extraBanks.size) log.push(`พบชื่อธนาคารในชีต Master ที่ไม่มีในฐานกฎ ${extraBanks.size} ชื่อ: ${[...extraBanks].map(esc).join(", ")}`);
+  $("#importLog").innerHTML=log.join("<br>");
+  markDirty(); renderAll(); toast("นำเข้าเรียบร้อย");
+}
+
+function exportExcel(){
+  if(!R.length){ toast("ยังไม่มีข้อมูล"); return; }
+  const head=COLS.map(c=>c[1]).concat(["ไฟล์ต้นทาง"]);
+  const rows=R.map(r=>COLS.map(([k])=>{
+    if(k==="active"||k==="closed") return r[k]?"ใช่":"ไม่";
+    if(k==="channel") return chanOut(r[k]);
+    if(k==="feeMethod") return r[k]==="cash"?"เงินสด":"หักบัญชี";
+    if(k==="sentDate"||k==="recvDate"||k==="updatedAt") return isoToTh(r[k]);
+    return r[k]??"";
+  }).concat([r.file||""]));
+  const reg=[["เลขที่เอกสาร","กลุ่มลูกค้า","ชื่อบริษัท","ผู้จัดทำ"],...[...new Map(R.map(r=>[r.ref,r])).values()].sort((a,b)=>a.ref.localeCompare(b.ref)).map(r=>[r.ref,r.group,fullName(r),r.preparer])];
+  const widths=[16,12,10,32,16,34,22,14,18,20,12,24,24];
+  const fname=`CF-Bank-Data_${isoToTh(todayISO()).replace(/\//g,"-")}.xlsx`;
+  if(typeof ExcelJS!=="undefined"){
+    // ไฟล์ส่งออกตั้งกระดาษ A4 แนวนอน พอดีความกว้าง 1 หน้า
+    const wb=new ExcelJS.Workbook(); const A4={paperSize:9,orientation:"landscape",fitToPage:true,fitToWidth:1,fitToHeight:0,margins:{left:.4,right:.4,top:.5,bottom:.5,header:.2,footer:.2}};
+    const add=(name,aoa,w,textCols)=>{ const ws=wb.addWorksheet(name,{pageSetup:A4,views:[{state:"frozen",ySplit:1}]});
+      ws.columns=aoa[0].map((h,i)=>({header:h,width:(w&&w[i])||14,style:textCols.includes(i)?{numFmt:"@"}:{}}));
+      aoa.slice(1).forEach(r=>ws.addRow(r.map(v=>v==null?"":String(v))));
+      ws.getRow(1).font={bold:true}; ws.pageSetup.printTitlesRow="1:1"; return ws; };
+    add("Data",[head,...rows],widths,["ref","taxId","feeAcc"].map(k=>COLS.findIndex(x=>x[0]===k)));
+    add("Running",reg,[16,12,40,12],[0]);
+    wb.xlsx.writeBuffer().then(buf=>{ const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([buf],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}));
+      a.download=fname; document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500); });
+  } else {
+    const ws=XLSX.utils.aoa_to_sheet([head,...rows]);
+    const range=XLSX.utils.decode_range(ws["!ref"]);
+    for(let R_=1;R_<=range.e.r;R_++) for(const k of ["taxId","feeAcc","ref"]){ const c=COLS.findIndex(x=>x[0]===k); const a=XLSX.utils.encode_cell({r:R_,c}); if(ws[a]){ ws[a].t="s"; ws[a].z="@"; } }
+    ws["!cols"]=widths.map(w=>({wch:w}));
+    const wb=XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb,ws,"Data"); XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(reg),"Running");
+    XLSX.writeFile(wb,fname);
+  }
+  dirty=false; toast("ส่งออกแล้ว ให้บันทึกทับไฟล์ใน OneDrive");
+}
+
+/* ================= Template (กรอกหลายรายการ) ================= */
+/* คอลัมน์ของ Template: ใช้ทั้งไฟล์ Excel และหน้าดูตัวอย่าง (req: true = ต้องกรอก, "acc" = ต้องกรอกถ้าหักบัญชี) */
+const TPL_COLS=[
+ {k:"group",h:"กลุ่มลูกค้า",w:12,req:"should",how:"เลือกจากรายการ (ตั้งรายชื่อกลุ่มในแท็บตั้งค่า) หรือพิมพ์เอง",ex:["A1","P2"]},
+ {k:"prefix",h:"คำนำหน้า",w:12,req:true,how:"เลือก: "+PREFIXES.map(p=>p.v).join(" / "),ex:["บจก.","หจก."]},
+ {k:"company",h:"ชื่อบริษัท",w:30,req:true,how:"ชื่อตามหนังสือรับรอง ไม่ต้องใส่ บจก. หรือ จำกัด",ex:["ตัวอย่างการค้า","สาธิตก่อสร้าง"]},
+ {k:"taxId",h:"เลขนิติบุคคล",w:17,req:true,how:"13 หลัก ช่องเป็นข้อความ เลข 0 ข้างหน้าไม่หาย",ex:["0105556012341","0303559001234"]},
+ {k:"bank",h:"ธนาคาร",w:36,req:true,how:"เลือกชื่อมาตรฐานจากรายการ",ex:["ธนาคาร กสิกรไทย จำกัด (มหาชน)","ธนาคาร ออมสิน"]},
+ {k:"sendBranch",h:"สาขาที่ส่งหนังสือยืนยัน",w:22,req:false,how:"ชื่อสาขา ระบบเติมคำว่า “สาขา” ให้ หรือพิมพ์ “สำนักงานใหญ่”",ex:["เซ็นทรัล โคราช","สำนักงานใหญ่"]},
+ {k:"feeMethod",h:"วิธีชำระค่าธรรมเนียม",w:14,req:false,how:"เลือก: หักบัญชี / เงินสด (เว้นว่าง = หักบัญชี)",ex:["หักบัญชี","เงินสด"]},
+ {k:"feeAcc",h:"เลขที่บัญชีที่หักค่าบริการ",w:20,req:"acc",how:"ใส่ขีดหรือไม่ใส่ก็ได้ ช่องเป็นข้อความ",ex:["123-4-56789-0",""]},
+ {k:"feeBranch",h:"สาขา",w:20,req:"acc",how:"สาขาของบัญชีที่หักค่าบริการ",ex:["เซ็นทรัล โคราช",""]},
+ {k:"accType",h:"ประเภทบัญชี",w:13,req:false,how:"เลือก: ออมทรัพย์ / กระแสรายวัน / ฝากประจำ",ex:["ออมทรัพย์",""]},
+ {k:"signer1",h:"ผู้ลงนามคนที่ 1",w:24,req:true,how:"ชื่อ-นามสกุลกรรมการหรือผู้มีอำนาจ",ex:["นายสมมติ ใจดี","นายตัวอย่าง มีสุข"]},
+ {k:"signer2",h:"ผู้ลงนามคนที่ 2",w:24,req:false,how:"ถ้าต้องลงนาม 2 คน",ex:["นางสาวทดลอง ใจงาม",""]},
+ {k:"preparer",h:"ผู้จัดทำ",w:12,req:false,how:"ชื่อพนักงานที่รับผิดชอบ",ex:["มิ้น","นัท"]},
+ {k:"active",h:"ขอรับรอง Active",w:11,req:false,how:"เลือก: ใช่ / ไม่ (เว้นว่าง = ใช่)",ex:["ใช่","ใช่"]},
+ {k:"closed",h:"ขอรับรอง Closed",w:11,req:false,how:"เลือก: ใช่ / ไม่ (เว้นว่าง = ใช่)",ex:["ใช่","ไม่"]},
+ {k:"channel",h:"ช่องทางตอบกลับ",w:13,req:false,how:"เลือก: ไปรษณีย์ / อีเมล (เว้นว่าง = ไม่ติ๊ก)",ex:["อีเมล","ไปรษณีย์"]},
+ {k:"note",h:"หมายเหตุ",w:24,req:false,how:"ข้อความอิสระ",ex:["",""]},
+];
+function showTemplatePreview(){
+  const colL=i=>String.fromCharCode(65+i);
+  const reqTag=r=>r===true?'<span class="tag error">ต้องกรอก</span>':r==="acc"?'<span class="tag warn">ต้องกรอกถ้าหักบัญชี</span>':r==="should"?'<span class="tag warn">ควรกรอก (ใช้ติดตาม)</span>':'<span class="tag info">ไม่บังคับ</span>';
+  $("#tplBody").innerHTML=`
+    <p class="muted" style="margin-top:0">ไฟล์ <b>CF-Bank-Template.xlsx</b> มี 3 ชีต: <b>ข้อมูล</b> (ไว้กรอก 500 แถว), <b>รายการ</b> (ตัวเลือกใน dropdown) และ <b>คำอธิบาย</b> · ฟอนต์ Angsana New 14 · ตั้งพิมพ์ A4 แนวนอน · ไม่มีช่องเลขที่อ้างอิง เพราะระบบออกเลขให้ตอนอัปโหลด</p>
+    <h3>ชีต “ข้อมูล” (ตัวอย่าง 2 แถว)</h3>
+    <div class="tbl-wrap xl" style="max-height:none"><table class="t xlsheet"><thead>
+      <tr><th class="rn"></th>${TPL_COLS.map((c,i)=>`<th class="cl">${colL(i)}</th>`).join("")}</tr>
+      <tr class="hdr"><td class="rn">1</td>${TPL_COLS.map(c=>`<td>${esc(c.h)}${c.req===true?" *":""}</td>`).join("")}</tr></thead><tbody>
+      ${[0,1].map(r=>`<tr><td class="rn">${r+2}</td>${TPL_COLS.map(c=>`<td>${esc(c.ex[r])}</td>`).join("")}</tr>`).join("")}
+      <tr><td class="rn">4</td>${TPL_COLS.map(()=>"<td></td>").join("")}</tr>
+    </tbody></table></div>
+    <h3>วิธีกรอกแต่ละคอลัมน์</h3>
+    <div class="tbl-wrap" style="max-height:none"><table class="t"><thead><tr><th>คอลัมน์</th><th>หัวคอลัมน์</th><th>สถานะ</th><th>วิธีกรอก / ตัวเลือก</th></tr></thead><tbody>
+      ${TPL_COLS.map((c,i)=>`<tr><td class="num">${colL(i)}</td><td><b>${esc(c.h)}</b></td><td>${reqTag(c.req)}</td><td>${esc(c.how)}</td></tr>`).join("")}
+    </tbody></table></div>
+    <p class="muted">* ตัวอย่างในหน้านี้เป็นข้อมูลสมมติ ไฟล์ที่ดาวน์โหลดจะเป็นแถวว่าง</p>`;
+  $("#tplDlg").showModal();
+}
+const groupList=()=>[...new Set([...String(S.groups||"").split(/[,\n]/).map(clean).filter(Boolean),...R.map(r=>r.group).filter(Boolean)])];
+async function downloadTemplate(){
+  if(typeof ExcelJS==="undefined"){ toast("โหลดไลบรารีสร้าง Excel ไม่สำเร็จ ให้ตรวจอินเทอร์เน็ตแล้วลองใหม่"); return; }
+  const T=TPL_COLS.map(c=>[c.k,c.h,c.w]);
+  const N=500, L=n=>String.fromCharCode(64+n);
+  const wb=new ExcelJS.Workbook(); wb.creator="CF Bank Manager";
+  const ws=wb.addWorksheet("ข้อมูล",{views:[{state:"frozen",ySplit:1}],
+    pageSetup:{paperSize:9,orientation:"landscape",fitToPage:true,fitToWidth:1,fitToHeight:0,margins:{left:.4,right:.4,top:.5,bottom:.5,header:.2,footer:.2}}});
+  ws.columns=T.map(([k,h,w])=>({header:h,key:k,width:w}));
+  const hr=ws.getRow(1); hr.height=30;
+  hr.eachCell(c=>{ c.font={bold:true,color:{argb:"FFFFFFFF"},name:"Angsana New",size:14}; c.fill={type:"pattern",pattern:"solid",fgColor:{argb:"FF102A4B"}}; c.border={bottom:{style:"medium",color:{argb:"FFE7277D"}}}; c.alignment={vertical:"middle",horizontal:"center",wrapText:true}; });
+  ["taxId","feeAcc"].forEach(k=>{ const ci=T.findIndex(t=>t[0]===k)+1; ws.getColumn(ci).numFmt="@"; });
+  for(let r=2;r<=N+1;r++) ws.getRow(r).font={name:"Angsana New",size:14};
+  // รายการตัวเลือก
+  const ls=wb.addWorksheet("รายการ",{pageSetup:{paperSize:9}});
+  const lists={A:["กลุ่มลูกค้า",...groupList()],B:["คำนำหน้า",...PREFIXES.map(p=>p.v)],C:["ธนาคาร",...BANKS.map(b=>b.name),...extraBanks],D:["ประเภทบัญชี","ออมทรัพย์","กระแสรายวัน","ฝากประจำ"],E:["ช่องทาง","ไปรษณีย์","อีเมล"]};
+  Object.entries(lists).forEach(([col,vals])=>vals.forEach((v,i)=>{ ls.getCell(`${col}${i+1}`).value=v; }));
+  ls.getRow(1).font={bold:true}; ["A","B","C","D","E"].forEach(c=>ls.getColumn(c).width=c==="C"?50:18);
+  const rng=(col,n)=>`'รายการ'!$${col}$2:$${col}$${Math.max(2,n)}`;
+  const dv=(key,opt)=>{ const ci=T.findIndex(t=>t[0]===key)+1; for(let r=2;r<=N+1;r++) ws.getCell(`${L(ci)}${r}`).dataValidation=opt; };
+  if(lists.A.length>1) dv("group",{type:"list",allowBlank:true,formulae:[rng("A",lists.A.length)],showErrorMessage:true,errorStyle:"warning",errorTitle:"กลุ่มลูกค้า",error:"ไม่อยู่ในรายชื่อกลุ่ม ต้องการใช้ค่านี้หรือไม่"});
+  dv("prefix",{type:"list",allowBlank:false,formulae:[rng("B",lists.B.length)],showErrorMessage:true,errorStyle:"warning",error:"คำนำหน้าไม่อยู่ในรายการ"});
+  dv("bank",{type:"list",allowBlank:false,formulae:[rng("C",lists.C.length)],showErrorMessage:true,errorStyle:"warning",errorTitle:"ธนาคาร",error:"ชื่อธนาคารไม่อยู่ในรายการมาตรฐาน ต้องการใช้ค่านี้หรือไม่"});
+  dv("accType",{type:"list",allowBlank:true,formulae:[rng("D",lists.D.length)]});
+  dv("channel",{type:"list",allowBlank:true,formulae:[rng("E",lists.E.length)]});
+  dv("feeMethod",{type:"list",allowBlank:true,formulae:['"หักบัญชี,เงินสด"']});
+  dv("active",{type:"list",allowBlank:true,formulae:['"ใช่,ไม่"']});
+  dv("closed",{type:"list",allowBlank:true,formulae:['"ใช่,ไม่"']});
+  dv("taxId",{type:"textLength",operator:"equal",allowBlank:true,formulae:[13],showErrorMessage:true,errorStyle:"warning",error:"เลขนิติบุคคลต้องมี 13 หลัก"});
+  // คำอธิบาย
+  const hs=wb.addWorksheet("คำอธิบาย",{pageSetup:{paperSize:9,orientation:"portrait",fitToPage:true,fitToWidth:1,fitToHeight:0}});
+  hs.getColumn(1).width=26; hs.getColumn(2).width=80;
+  const help=[["วิธีใช้ Template",""],["1","กรอกในชีต “ข้อมูล” 1 แถว = หนังสือ 1 ฉบับ (1 กิจการ × 1 ธนาคาร)"],["2","ไม่ต้องกรอกเลขที่อ้างอิง ระบบออกเลขให้ตอนอัปโหลด และไม่ซ้ำ"],
+    ["3","เลขนิติบุคคลและเลขบัญชีจัดรูปแบบเป็นข้อความไว้แล้ว เลข 0 ข้างหน้าจะไม่หาย"],["4","ช่องที่มีลูกศร ให้เลือกจากรายการ (ธนาคารต้องเลือกชื่อมาตรฐาน)"],
+    ["5","ขอรับรอง Active / Closed: เว้นว่าง = ใช่ · วิธีชำระค่าธรรมเนียม: เว้นว่าง = หักบัญชี ถ้าเลือก “เงินสด” ไม่ต้องกรอกเลขบัญชีและสาขา"],["6","บันทึกไฟล์แล้วลากไปวางในเว็บ CF Bank Manager"],["",""],
+    ["ช่องที่ต้องกรอก","คำนำหน้า, ชื่อบริษัท (ไม่ต้องใส่ บจก./จำกัด), เลขนิติบุคคล, ธนาคาร, ผู้ลงนามคนที่ 1 และถ้าหักบัญชี ต้องกรอกเลขที่บัญชีที่หักค่าบริการและสาขา"],
+    ["ชื่อสาขา","พิมพ์ชื่อสาขาได้เลย เช่น “เซ็นทรัล บางนา” ระบบเติมคำว่า “สาขา” ให้ในหนังสือ"],
+    ["ตัวอย่างแถว","กลุ่ม A1 | บจก. | ตัวอย่างการค้า | 0105556012341 | ธนาคาร กสิกรไทย จำกัด (มหาชน) | เซ็นทรัล โคราช | หักบัญชี | 123-4-56789-0 | เซ็นทรัล โคราช | ออมทรัพย์ | นายสมมติ ใจดี"]];
+  help.forEach(r=>hs.addRow(r)); hs.getRow(1).font={bold:true,size:14};
+  hs.eachRow(r=>r.eachCell(c=>{ c.alignment={wrapText:true,vertical:"top"}; }));
+  wb.views=[{activeTab:0}];
+  const buf=await wb.xlsx.writeBuffer();
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([buf],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}));
+  a.download="CF-Bank-Template.xlsx"; document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);
+  toast("ดาวน์โหลด Template แล้ว");
+}
+
+/* ================= Validation ================= */
+/* เติมคำว่า "สาขา" ถ้ายังไม่มี (ยกเว้นสำนักงานใหญ่) */
+const brName=s=>{ s=clean(s); if(!s) return ""; return /^(สาขา|สำนักงานใหญ่|สนญ)/.test(s)?s:`สาขา${s}`; };
+const fullName=r=>{ const n=clean(r.company); if(!n) return ""; return prefixInfo(r.prefix).full(n); };
+const nameKey=s=>clean(s).replace(/^(บจก\.?|บมจ\.?|หจก\.?|บริษัท|ห้างหุ้นส่วนจำกัด|ห้างหุ้นส่วนสามัญนิติบุคคล)/,"").replace(/จำกัด|\(มหาชน\)|มหาชน|[\s.]/g,"");
+/* ปีในเลขอ้างอิงเป็น พ.ศ. ของรอบปีบัญชี เช่น งบปีสิ้นสุด 31/12/2569 → YRCF-2569xxxx */
+const refYear=()=>{ const y=new Date(S.fyEnd+"T00:00:00").getFullYear(); return isNaN(y)?"":String(y+543); };
+function refRegex(){ return new RegExp(`^${(S.refPrefix||"YRCF").replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}-(\\d{4})(\\d{4})$`); }
+/* เลขรัน: เก็บเลขล่าสุดที่ออกแล้วต่อปี ไม่ลดลงแม้ลบรายการ จึงไม่ซ้ำ */
+function counterKey(){ return `${S.refPrefix||"YRCF"}-${refYear()}`; }
+function lastIssued(){
+  const re=refRegex(), y=refYear(); let max=+(S.counters||{})[counterKey()]||0;
+  R.forEach(r=>{ const m=String(r.ref).match(re); if(m&&m[1]===y) max=Math.max(max,+m[2]); });
+  return max;
+}
+function bumpCounter(ref){
+  const m=String(ref).match(refRegex()); if(!m) return;
+  const k=`${S.refPrefix||"YRCF"}-${m[1]}`; S.counters=S.counters||{};
+  if(+m[2]>(+S.counters[k]||0)){ S.counters[k]=+m[2]; saveSettings(); }
+}
+function issueRef(){
+  const n=lastIssued()+1;
+  if(n>9999){ throw new Error("เลขอ้างอิงเกิน 9999 ในรอบปีนี้"); }
+  const ref=`${S.refPrefix||"YRCF"}-${refYear()}${String(n).padStart(4,"0")}`;
+  bumpCounter(ref); return ref;
+}
+
+function validate(r,ctx){
+  const out=[]; const add=(level,field,msg)=>out.push({level,field,msg});
+  const req=[["ref","เลขที่อ้างอิง"],["prefix","คำนำหน้า"],["company","ชื่อกิจการ"],["taxId","เลขนิติบุคคล"],["bank","ธนาคาร"],["signer1","ผู้ลงนามคนที่ 1"]];
+  if(r.feeMethod!=="cash") req.push(["feeAcc","เลขที่บัญชีหักค่าบริการ"],["feeBranch","สาขาบัญชีหักค่าบริการ"]);
+  req.forEach(([k,l])=>{ if(!clean(r[k])) add("error",l,"ยังไม่ได้กรอก"); });
+  if(r.ref){
+    const m=r.ref.match(refRegex());
+    if(!m) add("error","เลขที่อ้างอิง",`รูปแบบไม่ตรง ${S.refPrefix}-ปี พ.ศ. 4 หลักตามด้วยเลข 4 หลัก`);
+    else if(m[1]!==refYear()) add("warn","เลขที่อ้างอิง",`เป็นเลขของปี ${m[1]}${+m[1]<2400?" (ค.ศ. รูปแบบเดิม)":""} ไม่ใช่รอบปี ${refYear()}`);
+    if(ctx.refCount.get(r.ref)>1) add("error","เลขที่อ้างอิง",`ซ้ำ ${ctx.refCount.get(r.ref)} รายการ (${[...new Set(ctx.refFiles.get(r.ref))].join(", ")})`);
+  }
+  if(!clean(r.group)) add("warn","กลุ่มลูกค้า","ยังไม่ได้ระบุกลุ่มลูกค้า");
+  const id=digits(r.taxId);
+  if(r.taxId){
+    if(id.length!==13) add("error","เลขนิติบุคคล",`มี ${id.length} หลัก ต้องเป็น 13 หลัก${r._taxIdNum?" (เก็บเป็นตัวเลขใน Excel เลข 0 ข้างหน้าอาจหาย)":""}`);
+    else if(!thaiIdValid(id)) add("warn","เลขนิติบุคคล","เลขตรวจสอบหลักสุดท้ายไม่ถูกต้อง ให้ตรวจกับหนังสือรับรอง");
+  }
+  const b=findBank(r.bank);
+  if(r.bank && !b){ add(extraBanks.has(clean(r.bank))?"info":"warn","ธนาคาร","ไม่มีในฐานกฎธนาคาร ให้ตรวจการสะกด"); }
+  else if(b && clean(r.bank)!==b.name) add("info","ธนาคาร",`ชื่อไม่ตรงชื่อมาตรฐาน: “${b.name}”`);
+  if(r.feeAcc && r.feeMethod!=="cash"){
+    const n=digits(r.feeAcc).length, ok=b?b.acc:[10];
+    if(!ok.includes(n)) add(n<10?"error":"warn","เลขที่บัญชี",`มี ${n} หลัก (ปกติ ${ok.join("/")} หลัก)${n<10?" เลข 0 ข้างหน้าอาจหาย":""}`);
+  }
+  if(!r.active && !r.closed) add("error","ขอรับรองบัญชี","ยังไม่ได้เลือก Active หรือ Closed");
+  if(b && b.tba){
+    if(r.channel==="email"){
+      if(b.email==="none") add("warn","ช่องทางตอบกลับ","ธนาคารนี้ตอบทางจดหมายเท่านั้น");
+      else if(b.email==="corporate" && GENERIC_MAIL.test(S.audEmail)) add("warn","ช่องทางตอบกลับ","ธนาคารนี้ตอบทางอีเมลเฉพาะอีเมลบริษัท อีเมลผู้สอบเป็นอีเมลทั่วไปจึงจะได้รับเป็นจดหมาย");
+    }
+    if(b.directorOnly && r.signer1) add("info","ผู้ลงนาม",`${b.code}: ผู้ลงนามต้องเป็นกรรมการตามหนังสือรับรองเท่านั้น`);
+  }
+  if(r.status==="ส่งธนาคารแล้ว"){
+    const d=daysSince(r.sentDate);
+    if(!r.sentDate) add("warn","วันที่ส่ง","สถานะเป็นส่งแล้ว แต่ยังไม่ได้ใส่วันที่ส่ง");
+    else if(d>30) add("warn","ติดตาม",`ส่งมาแล้ว ${d} วัน ยังไม่ได้รับตอบ ให้โทรติดตาม`);
+  }
+  if((r.status==="ได้รับตอบแล้ว"||r.status==="กระทบยอดแล้ว") && !r.recvDate) add("info","วันที่ได้รับ","ยังไม่ได้ใส่วันที่ได้รับตอบ");
+  return out;
+}
+let V=[]; // per record issues
+let GLOBAL=[];
+function runValidation(){
+  const refCount=new Map(), refFiles=new Map();
+  R.forEach(r=>{ if(!r.ref) return; refCount.set(r.ref,(refCount.get(r.ref)||0)+1); (refFiles.get(r.ref)||refFiles.set(r.ref,[]).get(r.ref)).push(r.file||"-"); });
+  const ctx={refCount,refFiles};
+  V=R.map(r=>validate(r,ctx));
+  GLOBAL=[];
+  if(!S.audName||!S.audAddr||!S.audEmail) GLOBAL.push({level:"error",msg:"ยังไม่ได้กรอกรายละเอียดผู้สอบบัญชีในแท็บ “ตั้งค่า”"});
+  if(GENERIC_MAIL.test(S.audEmail)) GLOBAL.push({level:"warn",msg:"อีเมลผู้สอบเป็นอีเมลทั่วไป ธนาคารกสิกร ซีไอเอ็มบี ttb และไอซีบีซีตอบทางอีเมลเฉพาะอีเมลบริษัท ควรใช้อีเมลโดเมนบริษัท"});
+}
+const lvlOrder={error:0,warn:1,info:2};
+const lvlName={error:"ผิดพลาด",warn:"ตรวจทาน",info:"ข้อมูล"};
+
+/* ================= Rendering ================= */
+function renderAll(){ runValidation(); renderHeader(); renderStats(); renderList(); renderIssues(); renderPrint(); if($("#counterIn")!==document.activeElement) fillCounter(); }
+function renderHeader(){
+  $("#hdrYear").textContent=`รอบปีสิ้นสุด ${thDate(S.fyEnd)}`;
+  $("#hdrCount").textContent=`${R.length} รายการ`;
+  const nErr=V.reduce((a,v)=>a+v.filter(i=>i.level==="error").length,0)+GLOBAL.filter(g=>g.level==="error").length;
+  const bd=$("#issueBadge"); bd.textContent=nErr; bd.classList.toggle("hidden",!nErr);
+}
+function renderStats(){
+  const by=s=>R.filter(r=>r.status===s).length;
+  const errRec=V.filter(v=>v.some(i=>i.level==="error")).length;
+  const warnRec=V.filter(v=>!v.some(i=>i.level==="error")&&v.some(i=>i.level==="warn")).length;
+  const overdue=R.filter(r=>r.status==="ส่งธนาคารแล้ว"&&daysSince(r.sentDate)>30).length;
+  const cards=[["ทั้งหมด",R.length,""],["ข้อมูลผิดพลาด",errRec,"bad"],["ต้องตรวจทาน",warnRec,"warn"],["ร่าง / รอลงนาม",by("ร่าง")+by("รอลูกค้าลงนาม"),""],
+    ["ส่งธนาคารแล้ว",by("ส่งธนาคารแล้ว"),""],["เกิน 30 วันยังไม่ตอบ",overdue,overdue?"bad":""],["ได้รับตอบแล้ว",by("ได้รับตอบแล้ว"),"ok"],["กระทบยอดแล้ว",by("กระทบยอดแล้ว"),"ok"]];
+  $("#stats").innerHTML=cards.map(([l,n,c])=>`<div class="stat ${c}"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
+  const todo=[];
+  if(GLOBAL.length) GLOBAL.forEach(g=>todo.push(`<span class="tag ${g.level}">${lvlName[g.level]}</span> ${esc(g.msg)}`));
+  if(errRec) todo.push(`<span class="tag error">ผิดพลาด</span> ${errRec} รายการมีข้อมูลผิดพลาด ต้องแก้ก่อนพิมพ์ ดูที่แท็บ “ตรวจข้อมูล”`);
+  if(overdue) todo.push(`<span class="tag warn">ติดตาม</span> ${overdue} รายการส่งเกิน 30 วันแล้วยังไม่ได้รับตอบ`);
+  const bankCount={}; R.forEach(r=>{ const b=findBank(r.bank); const k=b?b.code:(r.bank||"ไม่ระบุ"); bankCount[k]=(bankCount[k]||0)+1; });
+  if(R.length) todo.push(`<span class="tag info">ธนาคาร</span> ${Object.entries(bankCount).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`${esc(k)} ${n}`).join(" · ")}`);
+  $("#todo").innerHTML=todo.length?`<ul class="issue-list">${todo.map(t=>`<li>${t}</li>`).join("")}</ul>`:"ยังไม่มีข้อมูล";
+  // ตารางติดตามตามกลุ่มลูกค้า
+  const groups=[...new Set(R.map(r=>r.group||"(ไม่ระบุกลุ่ม)"))].sort((a,b)=>a.localeCompare(b,"th"));
+  const cols=STATUSES.filter(s=>s!=="ยกเลิก");
+  $("#groupTbl").innerHTML=groups.length?`<thead><tr><th>กลุ่มลูกค้า</th><th>ทั้งหมด</th>${cols.map(s=>`<th>${s}</th>`).join("")}<th>เกิน 30 วัน</th><th>% ได้รับตอบ</th><th>มีข้อผิดพลาด</th></tr></thead><tbody>`
+    +groups.map(g=>{ const idx=R.map((r,i)=>i).filter(i=>(R[i].group||"(ไม่ระบุกลุ่ม)")===g&&R[i].status!=="ยกเลิก");
+      const c=s=>idx.filter(i=>R[i].status===s).length, od=idx.filter(i=>R[i].status==="ส่งธนาคารแล้ว"&&daysSince(R[i].sentDate)>30).length;
+      const done=c("ได้รับตอบแล้ว")+c("กระทบยอดแล้ว"), err=idx.filter(i=>(V[i]||[]).some(x=>x.level==="error")).length;
+      return `<tr><td><a href="#" class="grpLink" data-g="${esc(g)}"><b>${esc(g)}</b></a></td><td class="num">${idx.length}</td>${cols.map(s=>`<td class="num">${c(s)||""}</td>`).join("")}<td class="num">${od?`<span class="tag error">${od}</span>`:""}</td><td class="num">${idx.length?Math.round(done/idx.length*100)+"%":"-"}</td><td class="num">${err?`<span class="tag error">${err}</span>`:""}</td></tr>`; }).join("")+"</tbody>"
+    :`<tbody><tr><td class="muted">ยังไม่มีข้อมูล</td></tr></tbody>`;
+}
+function fillFilters(){
+  const keep=id=>$(id).value;
+  const set=(id,vals,label)=>{ const cur=keep(id); $(id).innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option${v===cur?" selected":""}>${esc(v)}</option>`).join(""); };
+  set("#fGroup",[...new Set(R.map(r=>r.group).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"th")),"ทุกกลุ่มลูกค้า");
+  $("#groupList").innerHTML=groupList().map(g=>`<option value="${esc(g)}">`).join("");
+  set("#fStatus",STATUSES,"ทุกสถานะ");
+  set("#fBank",[...new Set(R.map(r=>{const b=findBank(r.bank);return b?b.code:r.bank}).filter(Boolean))].sort(),"ทุกธนาคาร");
+  set("#fPrep",[...new Set(R.map(r=>r.preparer).filter(Boolean))].sort(),"ทุกผู้จัดทำ");
+}
+function issueTags(iss){
+  if(!iss.length) return `<span class="tag ok">ผ่าน</span>`;
+  const c={error:0,warn:0,info:0}; iss.forEach(i=>c[i.level]++);
+  return ["error","warn","info"].filter(l=>c[l]).map(l=>`<span class="tag ${l}" title="${esc(iss.filter(i=>i.level===l).map(i=>i.field+": "+i.msg).join("\n"))}">${lvlName[l]} ${c[l]}</span>`).join("");
+}
+function filtered(){
+  const q=clean($("#q").value).toLowerCase(), fg=$("#fGroup").value, fs=$("#fStatus").value, fb=$("#fBank").value, fp=$("#fPrep").value, fi=$("#fIssue").value;
+  return R.map((r,i)=>i).filter(i=>{ const r=R[i], b=findBank(r.bank), iss=V[i]||[];
+    if(fg&&r.group!==fg) return false;
+    if(fs&&r.status!==fs) return false;
+    if(fb&&(b?b.code:r.bank)!==fb) return false;
+    if(fp&&r.preparer!==fp) return false;
+    if(fi==="error"&&!iss.some(x=>x.level==="error")) return false;
+    if(fi==="warn"&&!iss.some(x=>x.level==="warn")) return false;
+    if(fi==="clean"&&iss.some(x=>x.level!=="info")) return false;
+    if(q&&![r.ref,r.group,r.company,fullName(r),r.bank,b&&b.code,r.preparer,r.feeAcc].join(" ").toLowerCase().includes(q)) return false;
+    return true; });
+}
+function renderList(){
+  fillFilters();
+  const idx=filtered();
+  $("#listInfo").textContent=`แสดง ${idx.length} จาก ${R.length} รายการ · เลือกพิมพ์ ${printSel.size} รายการ`;
+  $("#tbl tbody").innerHTML=idx.map(i=>{ const r=R[i], b=findBank(r.bank);
+    return `<tr data-i="${i}">
+      <td><input type="checkbox" class="sel" ${printSel.has(i)?"checked":""}></td>
+      <td class="num">${esc(r.ref)}</td>
+      <td>${r.group?`<span class="tag info">${esc(r.group)}</span>`:`<span class="muted">-</span>`}</td>
+      <td>${esc(fullName(r))}<div class="muted">${esc(r.taxId)}</div></td>
+      <td>${b?`<b>${b.code}</b>`:esc(r.bank)}<div class="muted">${esc(r.sendBranch)}</div></td>
+      <td class="num">${esc(r.feeAcc)}<div class="muted">${esc(r.accType)}</div></td>
+      <td>${esc(r.preparer)}</td>
+      <td><select class="st">${STATUSES.map(s=>`<option${s===r.status?" selected":""}>${s}</option>`).join("")}</select></td>
+      <td class="num">${thShort(r.sentDate)}</td>
+      <td>${issueTags(V[i]||[])}</td>
+      <td><button class="sm edit">แก้ไข</button></td></tr>`; }).join("")||`<tr><td colspan="11" class="muted" style="padding:16px">ไม่มีรายการ</td></tr>`;
+}
+function renderIssues(){
+  $("#globalIssues").innerHTML=GLOBAL.length?`<ul class="issue-list">${GLOBAL.map(g=>`<li><span class="tag ${g.level}">${lvlName[g.level]}</span> ${esc(g.msg)}</li>`).join("")}</ul>`:`<span class="tag ok">ไม่พบปัญหาระดับภาพรวม</span>`;
+  const rows=[]; V.forEach((iss,i)=>iss.forEach(x=>rows.push({i,...x})));
+  rows.sort((a,b)=>lvlOrder[a.level]-lvlOrder[b.level]||String(R[a.i].ref).localeCompare(R[b.i].ref));
+  $("#issueTbl tbody").innerHTML=rows.map(x=>`<tr data-i="${x.i}"><td><span class="tag ${x.level}">${lvlName[x.level]}</span></td><td class="num">${esc(R[x.i].ref)}</td><td>${esc(fullName(R[x.i]))}</td><td>${esc(x.field)}</td><td>${esc(x.msg)}</td><td><button class="sm edit">แก้ไข</button></td></tr>`).join("")
+    ||`<tr><td colspan="6" style="padding:16px"><span class="tag ok">ทุกรายการผ่านการตรวจ</span></td></tr>`;
+}
+
+/* ---------- Letter ---------- */
+const CB=on=>`<span class="cb">${on?"☑":"☐"}</span>`;
+function letterHTML(r){
+  const P=prefixInfo(r.prefix), abbr=P.abbr, name=fullName(r), h=v=>`<span class="hl">${esc(v)}</span>`;
+  const bank=findBank(r.bank); const bankName=bank?bank.name:r.bank;
+  const signerTitle=P.signer==="หุ้นส่วนผู้จัดการ"
+    ? "(หุ้นส่วนผู้จัดการผู้มีอำนาจลงนามตามหนังสือรับรองของกระทรวงพาณิชย์ <u>หรือ</u><br>ผู้มีอำนาจสั่งจ่ายของบัญชีที่ระบุข้างต้น)"
+    : `(${esc(P.signer)}ผู้มีอำนาจลงนามตามหนังสือรับรองของกระทรวงพาณิชย์ <u>หรือ</u><br>ผู้มีอำนาจสั่งจ่ายของบัญชีที่ระบุข้างต้น)`;
+  const sig=n=>`<div class="sigblk"><div style="height:11mm"></div>.............................................................<br>(${h(n)})</div>`;
+  let no=0; const n=()=>++no;
+  return `<div class="letter">
+  ${S.showLetterhead?`<div class="lh">หัวจดหมายของนิติบุคคล</div>`:""}
+  <div class="ttl" style="font-size:${+S.titleSize||14}pt">แบบฟอร์มคำขอหนังสือยืนยันยอดธนาคาร</div>
+  <div class="refbox">เลขที่อ้างอิงของเอกสารคำขอ ${h(r.ref)}</div>
+  <div class="date">วันที่ ${h(thDate(S.letterDate))}</div>
+  <p>เรียน ผู้จัดการ${r.sendBranch?" "+h(brName(r.sendBranch)):""} ${h(bankName)} (ต่อไปในหนังสือฉบับนี้จะเรียกว่า “<b>ธนาคาร</b>”)</p>
+  <p>เพื่อประโยชน์ในการตรวจสอบ</p>
+  <table class="lt">
+    ${S.showFyLine?`<tr><td>${n()}. งบการเงินสำหรับปีสิ้นสุดวันที่</td><td><b>${h(thDate(S.fyEnd))}</b></td></tr>`:""}
+    <tr><td>${n()}. ชื่อนิติบุคคล</td><td><b>${h(name)}</b></td></tr>
+    <tr><td>${n()}. เลขทะเบียนนิติบุคคล</td><td><b>${h(r.taxId)}</b></td></tr>
+  </table>
+  <p class="ind">${abbr} ใคร่ขอความกรุณาธนาคารได้โปรดให้ข้อมูล ณ วันที่ ${h(thDate(S.asOf))} ของทุกบัญชีและธุรกรรมทางการเงินที่${abbr} มีกับธนาคาร ไม่ว่าจะเป็นกับสาขาใดของธนาคารก็ตาม หากธุรกรรมใดที่${abbr} ไม่มีกับธนาคาร โปรดระบุไว้โดยชัดเจนว่า “ไม่มี” แก่ผู้สอบบัญชีตามรายละเอียดที่แนบมานี้ โดยระบุประเภทสถานะบัญชีที่ต้องการขอรับรอง</p>
+  <p style="margin-left:12mm">${CB(r.active)} บัญชีเงินฝากที่มีอยู่ในระหว่างงวด/ปี <b>(Active)</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ${CB(r.closed)} บัญชีเงินฝากที่ปิดในระหว่างงวด/ปี <b>(Closed)</b></p>
+  <p>และได้โปรดนำส่งให้แก่ผู้สอบบัญชี ซึ่งมีรายละเอียดดังนี้</p>
+  <p style="margin-top:1.5mm"><b>รายละเอียดผู้สอบบัญชี :</b></p>
+  <table class="lt">
+    <tr><td>1. ชื่อ – นามสกุล</td><td><b>${h(S.audName)}</b></td></tr>
+    <tr><td>2. บริษัท/สำนักงาน</td><td><b>${h(S.audFirm)}</b></td></tr>
+    <tr><td>3. ที่อยู่</td><td><b>${h(S.audAddr)}</b></td></tr>
+    <tr><td>4. หมายเลขโทรศัพท์</td><td><b>${h(S.audPhone)}</b></td></tr>
+    <tr><td>5. อีเมล</td><td><b>${h(S.audEmail)}</b></td></tr>
+    <tr><td>6. ช่องทางการจัดส่ง</td><td>โปรดระบุ 1 ช่องทาง &nbsp;&nbsp; ${CB(r.channel==="post")} ไปรษณีย์ &nbsp;หรือ&nbsp; ${CB(r.channel==="email")} อีเมล<br>(การตอบกลับทางอีเมลขึ้นอยู่กับแต่ละธนาคาร และเมื่อส่งทางอีเมลแล้ว จะไม่นำส่งทางไปรษณีย์)</td></tr>
+  </table>
+  ${r.feeMethod==="cash"
+  ?`<p class="ind" style="margin-top:1.5mm">ทั้งนี้ ค่าธรรมเนียม / ค่าบริการจากการให้ข้อมูลนี้ ${abbr} ขอชำระเป็น<b>เงินสด</b>ให้แก่ธนาคารในวันที่ยื่นหนังสือฉบับนี้ โดยขอให้ธนาคารออกใบเสร็จรับเงินในนาม ${h(name)}</p>`
+  :`<p class="ind" style="margin-top:1.5mm">ทั้งนี้ ค่าธรรมเนียม / ค่าบริการจากการให้ข้อมูลนี้ ให้หักจากบัญชีของ${abbr} เลขที่ ${h(r.feeAcc)} ${h(brName(r.feeBranch))} ชื่อบัญชี ${h(name)}ในกรณีที่บัญชีดังกล่าวไม่มีเงิน หรือมีเงินไม่เพียงพอให้หัก ${abbr} ยังคงให้ถือว่าการยินยอมตามหนังสือฉบับนี้มีผลใช้บังคับกับบัญชีเงินฝากอื่นๆ ของ${abbr} ที่มีอยู่กับธนาคาร เพื่อการดำเนินการดังกล่าว อย่างไรก็ดี หากบัญชีที่จะดำเนินการหักค่าธรรมเนียม / ค่าบริการดังกล่าวข้างต้นเป็นบัญชีประเภทบัญชีกระแสรายวันและมีวงเงินกู้เบิกเงินเกินบัญชี ${abbr} ตกลงยินยอมให้ธนาคารหักเงินในวงเงินกู้เบิกเงินเกินบัญชีเพื่อชำระค่าธรรมเนียม รวมถึงค่าบริการ เบี้ยปรับ และค่าใช้จ่ายต่างๆ (ถ้ามี) ด้วย โดยให้ถือว่าเป็นหนี้กู้เบิกเงินเกินบัญชี และ${abbr} ยินยอมผูกพันรับผิดชอบชำระคืน ตามเงื่อนไขและข้อตกลงที่กำหนดไว้ในสัญญากู้เบิกเงินเกินบัญชี ที่ทำให้ไว้กับธนาคารทุกประการ</p>`}
+  <div class="sig"><div class="stamp">ตราประทับ<br>ของ${abbr}<br>(ถ้ามี)</div>
+    <div class="sigcol"><div class="closing">ขอแสดงความนับถือ</div><div class="sigrow">${sig(r.signer1)}${r.signer2?sig(r.signer2):""}</div><div class="sigtitle">${signerTitle}</div></div></div>
+</div>`;
+}
+function checklistFor(r){
+  const b=findBank(r.bank), it=[];
+  it.push("ลงนามโดยผู้มีอำนาจ"+(b&&b.tba?`: ${b.signer}`:" (ตรวจกับหนังสือรับรอง)"));
+  it.push("ประทับตราบริษัท (ถ้ามีเงื่อนไขกับกระทรวงพาณิชย์หรือธนาคาร)");
+  if(r.feeMethod==="cash") it.push("เตรียมเงินสดค่าธรรมเนียมไปยื่นพร้อมหนังสือ และขอใบเสร็จรับเงินในนามกิจการ");
+  if(b&&b.tba){
+    if(b.dbdReq) it.push(`แนบหนังสือรับรองกระทรวงพาณิชย์${/1 เดือน/.test(b.dbd)?"อายุไม่เกิน 1 เดือน":"อายุไม่เกิน 6 เดือน"} และสำเนาบัตรประชาชนกรรมการ (ลงนามรับรองสำเนา)`);
+    if(b.derivSep) it.push(`ทำหนังสือแยก: ${b.deriv}`);
+    it.push(`ยื่นที่: ${b.send}`);
+    it.push(`ซองตอบกลับ: ${b.env}`);
+  } else it.push("ธนาคารนี้ไม่อยู่ในตารางสมาคมธนาคารไทย ให้โทรสอบถามช่องทาง เอกสารประกอบ และค่าธรรมเนียมกับธนาคารโดยตรง");
+  it.push("บันทึกวันที่ส่งและเลขพัสดุในระบบ");
+  return it;
+}
+/* หน้าเงื่อนไขธนาคารของหนังสือแต่ละฉบับ (A4, ใช้ภายใน ไม่ต้องส่งธนาคาร) */
+function condHTML(r,iss){
+  const b=findBank(r.bank), P=prefixInfo(r.prefix), name=fullName(r);
+  const row=(k,v)=>`<tr><td>${k}</td><td>${v}</td></tr>`;
+  const warns=(iss||[]).filter(x=>x.level!=="error"&&!/กลุ่มลูกค้า/.test(x.field)).slice(0,3); // จำกัดเพื่อให้พอดี 1 หน้า A4
+  const rules=b&&b.tba
+    ? `<table class="lt">${row("ยื่นคำขอที่",esc(b.send))}${row("ผู้ลงนาม",esc(b.signer)+(b.directorOnly?" <b>(กรรมการเท่านั้น)</b>":""))}${row("หนังสือรับรอง",esc(b.dbd))}${row("ช่องทางตอบกลับ",esc(b.reply))}${row("อนุพันธ์/หลักประกัน",esc(b.deriv)+(b.derivSep?" <b>(ต้องทำหนังสือแยก)</b>":""))}${row("ซองตอบกลับ",esc(b.env))}</table>`
+    : `<div class="warnline">${esc(b?b.name:r.bank)} ไม่อยู่ในตารางสมาคมธนาคารไทย ให้โทรสอบถามช่องทางยื่น เอกสารประกอบ ค่าธรรมเนียม และวิธีตอบกลับกับธนาคารโดยตรง แล้วจดไว้ในช่องหมายเหตุ</div>`;
+  return `<div class="letter cond">
+  <div class="ctop"><div><b style="font-size:16pt">เงื่อนไขการยื่นหนังสือยืนยันยอดธนาคาร</b><br>เลขที่อ้างอิง <b>${esc(r.ref)}</b></div><div class="stampbox">ใช้ภายในสำนักงาน · ไม่ต้องส่งธนาคาร</div></div>
+  <table class="lt">
+    ${row("กิจการ",`<b>${esc(name)}</b> (${esc(r.taxId)})`)}
+    ${row("กลุ่มลูกค้า / ผู้จัดทำ",`${esc(r.group||"-")} / ${esc(r.preparer||"-")}`)}
+    ${row("ธนาคาร",`<b>${esc(b?b.name:r.bank)}</b>${b?` (${b.code})`:""}`)}
+    ${row("ส่งหนังสือที่",esc(brName(r.sendBranch)||"-"))}
+    ${row("ค่าธรรมเนียม",r.feeMethod==="cash"?"<b>ชำระเงินสด</b>":`หักบัญชี ${esc(r.feeAcc)} ${esc(brName(r.feeBranch))}`)}
+    ${row("ผู้ลงนามในหนังสือ",esc([r.signer1,r.signer2].filter(Boolean).join(" และ "))+` (${esc(P.signer)})`)}
+    ${row("ช่องทางตอบกลับที่ระบุ",r.channel==="post"?"ไปรษณีย์":r.channel==="email"?"อีเมล":"ไม่ได้ระบุ (ให้ลูกค้าเลือก)")}
+  </table>
+  <h4>กฎของธนาคาร</h4>${rules}
+  ${warns.length?`<h4>ข้อควรระวังจากการตรวจข้อมูล</h4>${warns.map(x=>`<div class="warnline">${esc(x.field)}: ${esc(x.msg)}</div>`).join("")}`:""}
+  <h4>Checklist ก่อนส่ง</h4>
+  <ul>${checklistFor(r).map(t=>`<li><span class="cb">☐</span> ${esc(t)}</li>`).join("")}
+    <li><span class="cb">☐</span> ถ่ายสำเนาหนังสือที่ลงนามแล้วเก็บเข้าแฟ้มงาน</li></ul>
+  <h4>บันทึกการส่ง / รับ</h4>
+  <table class="lt track"><tr><td>วันที่ยื่น / ส่ง</td><td>${esc(r.sentDate?thDate(r.sentDate):"")}</td><td style="width:30mm">ผู้ยื่น</td><td></td></tr>
+    <tr><td>เลขพัสดุ / Tracking</td><td>${esc(r.tracking||"")}</td><td>ค่าธรรมเนียม (บาท)</td><td></td></tr>
+    <tr><td>วันที่ได้รับตอบ</td><td>${esc(r.recvDate?thDate(r.recvDate):"")}</td><td>ผู้รับ</td><td></td></tr></table>
+  <div class="src">ที่มา: สมาคมธนาคารไทย “รายละเอียดการติดต่อสถาบันการเงินในการส่งหนังสือยืนยันยอด” (อัปเดต 1 ต.ค. 2568) และ “การรับหนังสือยืนยันยอดธนาคาร” (อัปเดต 6 ต.ค. 2568) · หมายเหตุ: ถ้ามีบัญชีหลายสาขาในธนาคารเดียวกัน ส่งคำขอฉบับเดียว · ถ้าเปลี่ยนกรรมการ หรือธนาคารยังไม่เคยได้รับสำเนาบัตรประชาชนกรรมการ ต้องแนบหนังสือรับรองและสำเนาบัตร · พิมพ์เมื่อ ${thDate(todayISO())}</div>
+</div>`;
+}
+/* หน้าที่จะพิมพ์ตามตัวเลือก */
+function pagesFor(sel){
+  const mode=$("#printMode").value;
+  return sel.flatMap(i=>mode==="cond"?[condHTML(R[i],V[i])]:mode==="both"?[letterHTML(R[i]),condHTML(R[i],V[i])]:[letterHTML(R[i])]);
+}
+function renderPrint(){
+  const sel=[...printSel].filter(i=>R[i]).sort((a,b)=>String(R[a].ref).localeCompare(R[b].ref));
+  const pm=$("#printMode").value, nPages=sel.length*(pm==="both"?2:1);
+  $("#printInfo").textContent=sel.length?`${sel.length} ฉบับ · ${nPages} หน้า A4`:"ยังไม่ได้เลือกรายการ";
+  const blocked=sel.filter(i=>(V[i]||[]).some(x=>x.level==="error"));
+  const gErr=GLOBAL.filter(g=>g.level==="error");
+  const pb=$("#printBlock");
+  if(blocked.length||gErr.length){ pb.classList.remove("hidden");
+    pb.innerHTML=`<b>ยังพิมพ์ไม่ได้:</b> `+[...gErr.map(g=>esc(g.msg)),...blocked.map(i=>`${esc(R[i].ref)} มีข้อผิดพลาด ${(V[i]||[]).filter(x=>x.level==="error").map(x=>esc(x.field)).join(", ")}`)].join(" · ");
+  } else pb.classList.add("hidden");
+  $("#btnDoPrint").disabled=$("#btnDoPdf").disabled=!sel.length||blocked.length>0||gErr.length>0;
+  $("#printArea").innerHTML=pagesFor(sel).join("");
+  $("#printArea").classList.toggle("nohl",!$("#hlFields").checked);
+  $$("#printArea .hl").forEach(e=>e.style.background=$("#hlFields").checked?"":"none");
+  $("#checklist").innerHTML=sel.length?sel.map(i=>{ const r=R[i]; const b=findBank(r.bank);
+    return `<div class="rulebox" style="margin:6px 0"><b>${esc(r.ref)}</b> · ${esc(fullName(r))} · ${b?esc(b.code):esc(r.bank)}<ul class="chk">${checklistFor(r).map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`; }).join("")
+    :"เลือกรายการจากแท็บ “รายการหนังสือ” แล้วกด “พิมพ์ที่เลือก”";
+  scaleLetters();
+}
+/* ---------- บันทึก PDF (A4) โดยไม่ผ่านหน้าต่างพิมพ์ ---------- */
+function loadScript(src){ return new Promise((ok,bad)=>{ if(document.querySelector(`script[src="${src}"]`)) return ok();
+  const s=document.createElement("script"); s.src=src; s.onload=ok; s.onerror=()=>bad(new Error("โหลดไลบรารีไม่สำเร็จ")); document.head.appendChild(s); }); }
+async function savePdf(){
+  const sel=[...printSel].filter(i=>R[i]).sort((a,b)=>String(R[a].ref).localeCompare(R[b].ref));
+  if(!sel.length) return;
+  const btn=$("#btnDoPdf"); btn.disabled=true; const label=btn.textContent;
+  try{
+    await loadScript("https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js");
+    await loadScript("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js");
+    await document.fonts.ready;
+    // วางหนังสือขนาดจริง (ไม่ย่อ ไม่ไฮไลต์) นอกจอ แล้วถ่ายทีละหน้า
+    const stage=document.createElement("div");
+    stage.style.cssText="position:fixed;left:-10000px;top:0;width:210mm;background:#fff;z-index:-1";
+    document.body.appendChild(stage);
+    const pdf=new window.jspdf.jsPDF({unit:"mm",format:"a4",orientation:"portrait",compress:true});
+    const pages=pagesFor(sel);
+    for(let n=0;n<pages.length;n++){
+      btn.textContent=`กำลังสร้าง ${n+1}/${pages.length}…`;
+      stage.innerHTML=pages[n];
+      const el=stage.firstElementChild;
+      el.style.boxShadow="none"; el.style.height="297mm"; el.style.minHeight="297mm"; el.style.overflow="hidden";
+      $$(".hl",el).forEach(x=>x.style.background="none");
+      const canvas=await html2canvas(el,{scale:2.5,backgroundColor:"#ffffff",useCORS:true,logging:false,width:el.offsetWidth,height:el.offsetHeight,windowWidth:el.offsetWidth});
+      if(n) pdf.addPage("a4","portrait");
+      pdf.addImage(canvas.toDataURL("image/jpeg",0.92),"JPEG",0,0,210,297);
+    }
+    stage.remove();
+    const r0=R[sel[0]], safe=s=>String(s||"").replace(/[\\/:*?"<>|]/g,"").trim();
+    const pm=$("#printMode").value, tail=pm==="cond"?"_เงื่อนไขธนาคาร":pm==="both"?"_พร้อมเงื่อนไข":"";
+    const fname=(sel.length===1?`${safe(r0.ref)}_${safe(fullName(r0))}_${safe((findBank(r0.bank)||{}).code||r0.bank)}`
+      :`หนังสือยืนยันยอด_${sel.length}ฉบับ_${isoToTh(todayISO()).replace(/\//g,"-")}`)+tail+".pdf";
+    pdf.save(fname);
+    toast(`บันทึก PDF แล้ว: ${fname}`);
+  }catch(e){ toast("สร้าง PDF ไม่สำเร็จ: "+e.message); }
+  finally{ btn.textContent=label; renderPrint(); }
+}
+function scaleLetters(){
+  const w=$("#printArea").clientWidth; const mm=96/25.4; const need=210*mm+8;
+  const small=w&&w<need;
+  $("#printArea").style.alignItems=small?"flex-start":"";
+  $$("#printArea .letter").forEach(el=>{ if(small){ const s=w/need; el.style.transformOrigin="top left"; el.style.transform=`scale(${s})`;
+      el.style.marginBottom=`${-(297*mm)*(1-s)}px`; el.style.marginRight=`${-(210*mm)*(1-s)}px`; }
+    else { el.style.transform=""; el.style.marginBottom=""; el.style.marginRight=""; } });
+}
+window.addEventListener("resize",scaleLetters);
+window.addEventListener("beforeprint",()=>$$("#printArea .letter").forEach(el=>{el.style.transform="";el.style.marginBottom="";el.style.marginRight="";}));
+window.addEventListener("afterprint",scaleLetters);
+
+function renderRules(){
+  $("#rulesTbl tbody").innerHTML=BANKS.map(b=>b.tba
+    ?`<tr><td><b>${b.code}</b><br>${esc(b.name)}</td><td>${esc(b.send)}</td><td>${esc(b.signer)}${b.directorOnly?' <span class="tag warn">กรรมการเท่านั้น</span>':""}</td><td>${esc(b.dbd)}</td><td>${esc(b.reply)} ${({corporate:'<span class="tag warn">อีเมลบริษัทเท่านั้น</span>',none:'<span class="tag info">ไม่ตอบอีเมล</span>'})[b.email]||""}</td><td>${esc(b.deriv)}${b.derivSep?' <span class="tag error">ทำแยก</span>':""}</td><td>${esc(b.env)}</td></tr>`
+    :`<tr><td><b>${b.code}</b><br>${esc(b.name)}</td><td colspan="6" class="muted">ไม่อยู่ในตารางสมาคมธนาคารไทย ให้ติดต่อธนาคารโดยตรง · เลขบัญชีปกติ ${b.acc.join("/")} หลัก</td></tr>`).join("");
+}
+
+/* ================= Edit dialog ================= */
+const previewRef=()=>`${S.refPrefix||"YRCF"}-${refYear()}${String(lastIssued()+1).padStart(4,"0")}`;
+function bankOptions(cur){
+  const names=[...BANKS.map(b=>b.name),...extraBanks];
+  const known=findBank(cur);
+  const extra=cur&&!known&&!names.includes(cur)?[cur]:[];
+  return `<option value=""></option>`+[...extra,...names].map(n=>`<option value="${esc(n)}"${(n===cur||(known&&n===known.name&&!extra.length&&cur&&bankKey(cur)===bankKey(n)))?" selected":""}>${esc(n)}${extra.includes(n)?" (ชื่อเดิมจากไฟล์)":""}</option>`).join("");
+}
+function openEdit(i){
+  editIdx=i; const r=i>=0?{...R[i]}:blankRecord();
+  const f=$("#editForm");
+  $("#dlgTitle").textContent=i>=0?`แก้ไข ${r.ref}`:"เพิ่มหนังสือใหม่";
+  f.ref.placeholder=i<0?`${previewRef()} (ออกเลขเมื่อกดบันทึก)`:"";
+  $("#dlgMeta").textContent=i>=0&&(r.createdBy||r.updatedBy)?`สร้างโดย ${r.createdBy||"-"} · แก้ไขล่าสุด ${r.updatedBy||"-"}${r.updatedAt?" "+thShort(r.updatedAt):""}`:"";
+  f.prefix.innerHTML=[...new Set([...PREFIXES.map(p=>p.v),r.prefix].filter(Boolean))].map(p=>`<option${p===r.prefix?" selected":""}>${esc(p)}</option>`).join("");
+  f.status.innerHTML=STATUSES.map(s=>`<option${s===r.status?" selected":""}>${s}</option>`).join("");
+  f.bank.innerHTML=bankOptions(r.bank);
+  if(r.bank && !f.bank.value){ /* choose exact */ }
+  for(const el of f.elements){ if(!el.name||el.tagName==="BUTTON"||["prefix","status","bank"].includes(el.name)) continue;
+    if(el.type==="checkbox") el.checked=!!r[el.name]; else if(el.classList.contains("thd")) el.value=isoToTh(r[el.name]); else el.value=r[el.name]??""; }
+  $$(".thd",f).forEach(showThd);
+  if(r.bank){ const exact=[...f.bank.options].find(o=>o.value===r.bank); if(exact) f.bank.value=r.bank; }
+  $("#btnDel").classList.toggle("hidden",i<0);
+  updateDlgInfo();
+  $("#dlg").showModal();
+}
+function formRecord(){
+  const f=$("#editForm"), base=editIdx>=0?{...R[editIdx]}:blankRecord();
+  for(const el of f.elements){ if(!el.name||el.tagName==="BUTTON"||el.name==="ref") continue;
+    base[el.name]=el.type==="checkbox"?el.checked:el.classList.contains("thd")?(thToIso(el.value)||""):clean(el.value); }
+  base.taxId=digits(base.taxId)||base.taxId; delete base._taxIdNum; delete base._feeAccNum;
+  return base;
+}
+function updateDlgInfo(){
+  const r=formRecord(); if(editIdx<0) r.ref=previewRef();
+  const refCount=new Map(), refFiles=new Map();
+  R.forEach((x,j)=>{ if(j===editIdx||!x.ref) return; refCount.set(x.ref,(refCount.get(x.ref)||0)+1); (refFiles.get(x.ref)||refFiles.set(x.ref,[]).get(x.ref)).push(x.file||"-"); });
+  if(r.ref){ refCount.set(r.ref,(refCount.get(r.ref)||0)+1); (refFiles.get(r.ref)||refFiles.set(r.ref,[]).get(r.ref)).push("รายการนี้"); }
+  const iss=validate(r,{refCount,refFiles});
+  $("#dlgIssues").innerHTML=iss.length?`<div class="rulebox"><b>ผลตรวจ</b><ul class="issue-list">${iss.map(x=>`<li><span class="tag ${x.level}">${lvlName[x.level]}</span> ${esc(x.field)}: ${esc(x.msg)}</li>`).join("")}</ul></div>`:`<span class="tag ok">ข้อมูลผ่านการตรวจ</span>`;
+  const b=findBank(r.bank);
+  $("#btnFixBank").classList.toggle("hidden",!(b&&r.bank!==b.name));
+  $("#dlgRules").innerHTML=b?(b.tba?`<div class="rulebox"><b>กฎของ ${esc(b.code)}</b><dl><dt>ยื่นที่</dt><dd>${esc(b.send)}</dd><dt>ผู้ลงนาม</dt><dd>${esc(b.signer)}</dd><dt>หนังสือรับรองกระทรวงพาณิชย์</dt><dd>${esc(b.dbd)}</dd><dt>ช่องทางตอบกลับ</dt><dd>${esc(b.reply)}</dd><dt>อนุพันธ์/หลักประกัน</dt><dd>${esc(b.deriv)}</dd><dt>ซองตอบกลับ</dt><dd>${esc(b.env)}</dd></dl></div>`
+    :`<div class="notice warn">${esc(b.name)} ไม่อยู่ในตารางสมาคมธนาคารไทย ให้สอบถามเงื่อนไขกับธนาคารโดยตรง</div>`):"";
+}
+
+/* ================= Sample data (fictitious) ================= */
+function makeId(seed){ let b=("01055"+String(seed).padStart(7,"0")).slice(0,12); let s=0; for(let i=0;i<12;i++) s+=+b[i]*(13-i); return b+((11-s%11)%10); }
+function loadSample(){
+  const y=refYear(), p=S.refPrefix||"YRCF", ref=n=>`${p}-${y}${String(n).padStart(4,"0")}`;
+  const base={sendBranch:"",accType:"ออมทรัพย์",signer2:"",status:"ร่าง",sentDate:"",tracking:"",recvDate:"",note:"",active:true,closed:true,channel:"",file:"ข้อมูลตัวอย่าง.xlsx"};
+  const sent=new Date(Date.now()-40*864e5).toISOString().slice(0,10), sent2=new Date(Date.now()-8*864e5).toISOString().slice(0,10);
+  R=[
+    {...base,ref:ref(1),prefix:"บจก.",company:"ตัวอย่างการค้า",taxId:makeId(5601234),bank:"ธนาคาร กสิกรไทย จำกัด (มหาชน)",sendBranch:"สาขาเซ็นทรัล โคราช",feeAcc:"123-4-56789-0",feeBranch:"สาขาเซ็นทรัล โคราช",signer1:"นายสมมติ ใจดี",preparer:"มิ้น",status:"ส่งธนาคารแล้ว",sentDate:sent,tracking:"EF123456789TH",channel:"email"},
+    {...base,ref:ref(2),prefix:"บจก.",company:"ตัวอย่างการค้า",taxId:makeId(5601234),bank:"ธนาคาร กรุงไทย จำกัด (มหาชน)",sendBranch:"สาขาถนนมิตรภาพ",feeAcc:"987-6-54321-0",feeBranch:"สาขาถนนมิตรภาพ",accType:"กระแสรายวัน",signer1:"นายสมมติ ใจดี",signer2:"นางสาวทดลอง ใจงาม",preparer:"มิ้น",status:"ส่งธนาคารแล้ว",sentDate:sent2},
+    {...base,ref:ref(3),prefix:"หจก.",company:"สาธิตก่อสร้าง",taxId:"0303559001234",bank:"ธนาคาร​ ไทยพาณิชย์ จำกัด (มหาชน)",feeAcc:"555-1-23456-7",feeBranch:"สาขาปากช่อง",signer1:"นายตัวอย่าง มีสุข",preparer:"นัท",status:"ได้รับตอบแล้ว",sentDate:sent,recvDate:sent2},
+    {...base,ref:ref(5),prefix:"บจก.",company:"เดโม่ ฟาร์ม",taxId:makeId(5609999),bank:"ธนาคาร เพื่อการเกษตรและสหกรณ์การเกษตร",feeAcc:"020221392783",feeBranch:"สาขาสีคิ้ว",signer1:"นายจำลอง ทำงาน",preparer:"อุ้ม"},
+    {...base,ref:ref(6),prefix:"บจก.",company:"ทดสอบ เทรดดิ้ง",taxId:"10555600123",bank:"ธนาคาร ทหารไทย ธนชาต",feeAcc:"821143314",feeBranch:"สาขาบัวใหญ่",accType:"กระแสรายวัน",signer1:"",preparer:"อุ้ม"},
+    {...base,ref:ref(6),prefix:"บจก.",company:"ทดสอบ เทรดดิ้ง",taxId:makeId(5600123),bank:"ธนาคาร ยูโอบี จำกัด (มหาชน)",feeAcc:"111-2-33333-4",feeBranch:"สาขาโคราช",signer1:"นายผู้จัดการ ตัวอย่าง",preparer:"ฟาร์",file:"ไฟล์ตัวอย่างอีกไฟล์.xlsx"},
+  ];
+  ["กลุ่มตัวอย่าง ก","กลุ่มตัวอย่าง ก","กลุ่มตัวอย่าง ข","กลุ่มตัวอย่าง ข","","กลุ่มตัวอย่าง ค"].forEach((g,i)=>R[i].group=g);
+  R.forEach(r=>{ r.bank=clean(r.bank); bumpCounter(r.ref); });
+  if(!S.audName){ Object.assign(S,{audName:"(ชื่อผู้สอบบัญชีตัวอย่าง)",audFirm:"(สำนักงานสอบบัญชีตัวอย่าง)",audAddr:"(ที่อยู่ตัวอย่าง)",audPhone:"0X-XXX-XXXX",audEmail:"audit@example.com"}); saveSettings(); fillSettings(); }
+  printSel=new Set([0,1,2]);
+  markDirty(); renderAll(); toast("โหลดข้อมูลตัวอย่าง (ข้อมูลสมมติ) แล้ว");
+}
+
+/* ================= Settings ================= */
+function fillSettings(){
+  $$("#setForm [data-k]").forEach(el=>{ const k=el.dataset.k; if(el.type==="checkbox") el.checked=!!S[k]; else if(el.classList.contains("thd")) el.value=isoToTh(S[k]); else el.value=S[k]??""; });
+  $$("#setForm .thd").forEach(showThd); fillCounter(); settingsWarn(); }
+function fillCounter(){ const n=lastIssued(); $("#counterIn").value=n; $("#counterShow").textContent=`เลขถัดไปที่จะออก: ${previewRef()}`; }
+function settingsWarn(){
+  const w=[];
+  if(GENERIC_MAIL.test(S.audEmail)) w.push(`<div class="notice warn">อีเมลนี้เป็นอีเมลทั่วไป ธนาคารกสิกร ซีไอเอ็มบี ttb และไอซีบีซีจะตอบเป็นจดหมายแทนอีเมล แนะนำให้ใช้อีเมลโดเมนบริษัท</div>`);
+  if(S.asOf!==S.fyEnd) w.push(`<div class="notice warn">วันที่ขอข้อมูลไม่ตรงกับวันสิ้นรอบปีบัญชี ให้ตรวจว่าตั้งใจหรือไม่</div>`);
+  $("#setWarn").innerHTML=w.join("");
+}
+
+/* ================= Events ================= */
+$("#tabs").addEventListener("click",e=>{ const b=e.target.closest("button[data-tab]"); if(!b) return;
+  $$("#tabs button").forEach(x=>x.classList.toggle("on",x===b)); $$("section.tab").forEach(s=>s.classList.toggle("on",s.id==="tab-"+b.dataset.tab));
+  if(b.dataset.tab==="print") requestAnimationFrame(scaleLetters);
+  safeLS(()=>sessionStorage.setItem("cfbank.tab",b.dataset.tab)); });
+const drop=$("#drop"), fin=$("#fileIn");
+drop.addEventListener("click",()=>fin.click());
+fin.addEventListener("change",()=>{ if(fin.files.length) importFiles([...fin.files]); fin.value=""; });
+["dragenter","dragover"].forEach(t=>drop.addEventListener(t,e=>{e.preventDefault();drop.classList.add("over")}));
+["dragleave","drop"].forEach(t=>drop.addEventListener(t,e=>{e.preventDefault();drop.classList.remove("over")}));
+drop.addEventListener("drop",e=>{ const fs=[...e.dataTransfer.files].filter(f=>/\.xlsx?$/i.test(f.name)); if(fs.length) importFiles(fs); });
+$("#btnExport").onclick=exportExcel;
+$("#btnSample").onclick=()=>{ if(R.length&&!confirm("แทนที่รายการปัจจุบันด้วยข้อมูลตัวอย่าง?")) return; loadSample(); };
+$("#btnClear").onclick=()=>{ if(!R.length||!confirm("ล้างรายการทั้งหมดในเบราว์เซอร์นี้? (ไฟล์ใน OneDrive ไม่ถูกแตะ · เลขรันล่าสุดยังจำไว้ ไม่ออกเลขซ้ำ)")) return; R=[];printSel.clear();dirty=false;persistRecords();renderAll(); };
+$("#btnNew").onclick=()=>openEdit(-1);
+$("#btnTemplate").onclick=downloadTemplate;
+$("#btnTplView").onclick=showTemplatePreview;
+$("#btnTplDl").onclick=downloadTemplate;
+["#q","#fGroup","#fStatus","#fBank","#fPrep","#fIssue"].forEach(s=>$(s).addEventListener("input",renderList));
+document.addEventListener("click",e=>{ const a=e.target.closest("a.grpLink"); if(!a) return; e.preventDefault();
+  $('#tabs button[data-tab="list"]').click(); renderList(); $("#fGroup").value=a.dataset.g==="(ไม่ระบุกลุ่ม)"?"":a.dataset.g; renderList(); });
+document.addEventListener("input",e=>{ if(e.target.classList&&e.target.classList.contains("thd")) showThd(e.target); });
+$("#tbl").addEventListener("change",e=>{ const tr=e.target.closest("tr[data-i]"); if(!tr) return; const i=+tr.dataset.i;
+  if(e.target.classList.contains("sel")){ e.target.checked?printSel.add(i):printSel.delete(i); $("#listInfo").textContent=`แสดง ${filtered().length} จาก ${R.length} รายการ · เลือกพิมพ์ ${printSel.size} รายการ`; renderPrint(); }
+  if(e.target.classList.contains("st")){ R[i].status=e.target.value; touch(R[i]); if(R[i].status==="ส่งธนาคารแล้ว"&&!R[i].sentDate) R[i].sentDate=todayISO(); if(R[i].status==="ได้รับตอบแล้ว"&&!R[i].recvDate) R[i].recvDate=todayISO(); markDirty(); renderAll(); }
+});
+document.addEventListener("click",e=>{ const b=e.target.closest("button.edit"); if(!b) return; openEdit(+b.closest("tr[data-i]").dataset.i); });
+$("#btnSelAll").onclick=()=>{ filtered().forEach(i=>printSel.add(i)); renderList(); renderPrint(); };
+$("#btnSelNone").onclick=()=>{ printSel.clear(); renderList(); renderPrint(); };
+$("#btnPrintSel").onclick=()=>{ if(!printSel.size){ toast("ยังไม่ได้เลือกรายการ"); return; } $('#tabs button[data-tab="print"]').click(); };
+$("#hlFields").onchange=renderPrint;
+$("#printMode").value=["letter","both","cond"].includes(S.printMode)?S.printMode:"letter";
+$("#printMode").onchange=()=>{ S.printMode=$("#printMode").value; saveSettings(); renderPrint(); };
+$("#btnDoPrint").onclick=()=>window.print();
+$("#btnDoPdf").onclick=savePdf;
+$("#editForm").addEventListener("input",updateDlgInfo);
+$("#editForm").addEventListener("submit",e=>{
+  if(e.submitter&&e.submitter.value==="save"){ const bad=$$("#editForm .thd").filter(el=>thToIso(el.value)===null);
+    if(bad.length){ e.preventDefault(); bad[0].focus(); toast("รูปแบบวันที่ไม่ถูกต้อง ให้ใช้ วว/ดด/พ.ศ. เช่น 05/01/2570"); } } });
+$("#btnFixBank").onclick=()=>{ const f=$("#editForm"), b=findBank(f.bank.value); if(b){ f.bank.innerHTML=bankOptions(b.name); f.bank.value=b.name; updateDlgInfo(); } };
+$("#btnDel").onclick=()=>{ if(editIdx<0||!confirm(`ลบ ${R[editIdx].ref}?`)) return; R.splice(editIdx,1); printSel=new Set([...printSel].filter(i=>i!==editIdx).map(i=>i>editIdx?i-1:i)); $("#dlg").close("deleted"); markDirty(); renderAll(); };
+$("#dlg").addEventListener("close",()=>{ if($("#dlg").returnValue!=="save") return; const r=formRecord();
+  touch(r);
+  if(editIdx>=0) R[editIdx]=r; else { r.ref=issueRef(); R.push(r); printSel.add(R.length-1); }
+  markDirty(); renderAll(); toast(`บันทึก ${r.ref} แล้ว`); });
+$("#setForm").addEventListener("input",e=>{
+  if(e.target.id==="counterIn"){ const n=parseInt(digits(e.target.value)||"0",10), min=Math.max(0,...R.map(r=>{const m=String(r.ref).match(refRegex());return m&&m[1]===refYear()?+m[2]:0;}));
+    S.counters=S.counters||{}; S.counters[counterKey()]=Math.max(n,min); saveSettings();
+    $("#counterShow").textContent=`เลขถัดไปที่จะออก: ${previewRef()}${n<min?` (ตั้งต่ำกว่า ${min} ไม่ได้ เพราะมีเลขนั้นในรายการแล้ว)`:""}`; return; }
+  const el=e.target.closest("[data-k]"); if(!el) return; const k=el.dataset.k;
+  if(el.classList.contains("thd")){ const iso=thToIso(el.value); if(iso===null||!iso) return; S[k]=iso; }
+  else S[k]=el.type==="checkbox"?el.checked:el.value;
+  saveSettings(); if(k==="persist") persistRecords(); if(k==="fyEnd"||k==="refPrefix") fillCounter(); settingsWarn(); renderAll(); });
+
+/* ================= Init ================= */
+/* ให้แถบแท็บติดใต้หัวเว็บพอดี แม้หัวเว็บขึ้นบรรทัดใหม่ */
+function syncNav(){ const h=$(".app-head"); $("nav.tabs").style.top=getComputedStyle(h).position==="sticky"?h.offsetHeight+"px":"0"; }
+window.addEventListener("resize",syncNav); $(".app-head .logo").addEventListener("load",syncNav);
+fillSettings(); renderRules(); restoreRecords(); renderAll(); loadIdentity(); syncNav();
+const lastTab=safeLS(()=>sessionStorage.getItem("cfbank.tab"),null); if(lastTab){ const b=$(`#tabs button[data-tab="${lastTab}"]`); if(b) b.click(); }
+</script>
+</body>
+</html>
