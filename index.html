@@ -248,6 +248,10 @@ table.xlsheet tr.hdr td:not(.rn){background:var(--acc);color:#fff;font-weight:bo
         <option value="letter">หนังสือเท่านั้น</option>
         <option value="both">หนังสือ + เงื่อนไขธนาคาร (แนบท้ายแต่ละฉบับ)</option>
         <option value="cond">เงื่อนไขธนาคารเท่านั้น</option></select></label>
+      <label class="row">ไฟล์ PDF <select id="pdfMode">
+        <option value="one">รวมเป็นไฟล์เดียว</option>
+        <option value="zip">แยกไฟล์ทีละฉบับ (รวมใน ZIP ดาวน์โหลดครั้งเดียว)</option>
+        <option value="each">แยกไฟล์ทีละฉบับ (ดาวน์โหลดทีละไฟล์)</option></select></label>
       <label class="row"><input type="checkbox" id="hlFields"> ไฮไลต์ช่องข้อมูล (แสดงบนจอเท่านั้น)</label>
       <button id="btnDoPrint" class="pri">พิมพ์</button>
       <button id="btnDoPdf" class="pri">บันทึก PDF</button>
@@ -1051,10 +1055,11 @@ function condHTML(r,iss){
 </div>`;
 }
 /* หน้าที่จะพิมพ์ตามตัวเลือก */
-function pagesFor(sel){
+function pagesForOne(i){
   const mode=$("#printMode").value;
-  return sel.flatMap(i=>mode==="cond"?[condHTML(R[i],V[i])]:mode==="both"?[letterHTML(R[i]),condHTML(R[i],V[i])]:[letterHTML(R[i])]);
+  return mode==="cond"?[condHTML(R[i],V[i])]:mode==="both"?[letterHTML(R[i]),condHTML(R[i],V[i])]:[letterHTML(R[i])];
 }
+function pagesFor(sel){ return sel.flatMap(pagesForOne); }
 function renderPrint(){
   const sel=[...printSel].filter(i=>R[i]).sort((a,b)=>String(R[a].ref).localeCompare(R[b].ref));
   const pm=$("#printMode").value, nPages=sel.length*(pm==="both"?2:1);
@@ -1089,28 +1094,49 @@ async function savePdf(){
     const stage=document.createElement("div");
     stage.style.cssText="position:fixed;left:-10000px;top:0;width:210mm;background:#fff;z-index:-1";
     document.body.appendChild(stage);
-    const pdf=new window.jspdf.jsPDF({unit:"mm",format:"a4",orientation:"portrait",compress:true});
-    const pages=pagesFor(sel);
-    for(let n=0;n<pages.length;n++){
-      btn.textContent=`กำลังสร้าง ${n+1}/${pages.length}…`;
-      stage.innerHTML=pages[n];
-      const el=stage.firstElementChild;
-      el.style.boxShadow="none"; el.style.height="297mm"; el.style.minHeight="297mm"; el.style.overflow="hidden";
-      $$(".hl",el).forEach(x=>x.style.background="none");
-      const canvas=await html2canvas(el,{scale:2.5,backgroundColor:"#ffffff",useCORS:true,logging:false,width:el.offsetWidth,height:el.offsetHeight,windowWidth:el.offsetWidth});
-      if(n) pdf.addPage("a4","portrait");
-      pdf.addImage(canvas.toDataURL("image/jpeg",0.92),"JPEG",0,0,210,297);
+    const pm=$("#printMode").value, tail=pm==="cond"?"_เงื่อนไขธนาคาร":pm==="both"?"_พร้อมเงื่อนไข":"";
+    const safe=s=>String(s||"").replace(/[\\/:*?"<>|]/g,"").trim();
+    const oneName=r=>`${safe(r.ref)}_${safe(fullName(r))}_${safe((findBank(r.bank)||{}).code||r.bank)}${tail}.pdf`;
+    const dateTag=isoToTh(todayISO()).replace(/\//g,"-");
+    // แบ่งเป็นไฟล์: รวมไฟล์เดียว หรือ 1 ฉบับต่อ 1 ไฟล์
+    const out=$("#pdfMode").value;
+    const groups=(out==="one"||sel.length===1)
+      ? [{name:sel.length===1?oneName(R[sel[0]]):`หนังสือยืนยันยอด_${sel.length}ฉบับ_${dateTag}${tail}.pdf`,pages:pagesFor(sel)}]
+      : sel.map(i=>({name:oneName(R[i]),pages:pagesForOne(i)}));
+    const used=new Set(); groups.forEach(g=>{ let n=g.name,k=2; while(used.has(n)) n=g.name.replace(/\.pdf$/,`_${k++}.pdf`); used.add(n); g.name=n; });
+    const total=groups.reduce((a,g)=>a+g.pages.length,0); let done=0;
+    for(const g of groups){
+      const pdf=new window.jspdf.jsPDF({unit:"mm",format:"a4",orientation:"portrait",compress:true});
+      for(let n=0;n<g.pages.length;n++){
+        btn.textContent=`กำลังสร้าง ${++done}/${total}…`;
+        stage.innerHTML=g.pages[n];
+        const el=stage.firstElementChild;
+        el.style.boxShadow="none"; el.style.height="297mm"; el.style.minHeight="297mm"; el.style.overflow="hidden";
+        $$(".hl",el).forEach(x=>x.style.background="none");
+        const canvas=await html2canvas(el,{scale:2.5,backgroundColor:"#ffffff",useCORS:true,logging:false,width:el.offsetWidth,height:el.offsetHeight,windowWidth:el.offsetWidth});
+        if(n) pdf.addPage("a4","portrait");
+        pdf.addImage(canvas.toDataURL("image/jpeg",0.92),"JPEG",0,0,210,297);
+      }
+      g.pdf=pdf;
     }
     stage.remove();
-    const r0=R[sel[0]], safe=s=>String(s||"").replace(/[\\/:*?"<>|]/g,"").trim();
-    const pm=$("#printMode").value, tail=pm==="cond"?"_เงื่อนไขธนาคาร":pm==="both"?"_พร้อมเงื่อนไข":"";
-    const fname=(sel.length===1?`${safe(r0.ref)}_${safe(fullName(r0))}_${safe((findBank(r0.bank)||{}).code||r0.bank)}`
-      :`หนังสือยืนยันยอด_${sel.length}ฉบับ_${isoToTh(todayISO()).replace(/\//g,"-")}`)+tail+".pdf";
-    pdf.save(fname);
-    toast(`บันทึก PDF แล้ว: ${fname}`);
+    if(groups.length===1){ groups[0].pdf.save(groups[0].name); toast(`บันทึก PDF แล้ว: ${groups[0].name}`); }
+    else if(out==="zip"){
+      btn.textContent="กำลังรวมไฟล์ ZIP…";
+      await loadScript("https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js");
+      const zip=new JSZip(); groups.forEach(g=>zip.file(g.name,g.pdf.output("arraybuffer")));
+      const zname=`หนังสือยืนยันยอด_${groups.length}ไฟล์_${dateTag}${tail}.zip`;
+      downloadBlob(await zip.generateAsync({type:"blob"}),zname);
+      toast(`บันทึก ZIP แล้ว: ${zname} (${groups.length} ไฟล์ PDF)`);
+    } else {
+      for(let k=0;k<groups.length;k++){ btn.textContent=`กำลังดาวน์โหลด ${k+1}/${groups.length}…`; groups[k].pdf.save(groups[k].name); await new Promise(r=>setTimeout(r,600)); }
+      toast(`ดาวน์โหลด PDF ${groups.length} ไฟล์แล้ว (ถ้าเบราว์เซอร์ถามเรื่องดาวน์โหลดหลายไฟล์ ให้กดอนุญาต)`);
+    }
   }catch(e){ toast("สร้าง PDF ไม่สำเร็จ: "+e.message); }
   finally{ btn.textContent=label; renderPrint(); }
 }
+function downloadBlob(blob,name){ const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=name;
+  document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000); }
 function scaleLetters(){
   const w=$("#printArea").clientWidth; const mm=96/25.4; const need=210*mm+8;
   const small=w&&w<need;
@@ -1241,6 +1267,8 @@ $("#btnPrintSel").onclick=()=>{ if(!printSel.size){ toast("ยังไม่ไ
 $("#hlFields").onchange=renderPrint;
 $("#printMode").value=["letter","both","cond"].includes(S.printMode)?S.printMode:"letter";
 $("#printMode").onchange=()=>{ S.printMode=$("#printMode").value; saveSettings(); renderPrint(); };
+$("#pdfMode").value=["one","zip","each"].includes(S.pdfMode)?S.pdfMode:"one";
+$("#pdfMode").onchange=()=>{ S.pdfMode=$("#pdfMode").value; saveSettings(); };
 $("#btnDoPrint").onclick=()=>window.print();
 $("#btnDoPdf").onclick=savePdf;
 $("#editForm").addEventListener("input",updateDlgInfo);
